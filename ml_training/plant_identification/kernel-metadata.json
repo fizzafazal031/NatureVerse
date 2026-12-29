@@ -1,0 +1,17 @@
+{
+  "id": "fizzafazal/natureverse-plant-identification-train",
+  "title": "NatureVerse Plant Identification Train",
+  "code_file": "natureverse_plant_id_train.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "marquis03/plants-classification",
+    "marquis03/flower-classification"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

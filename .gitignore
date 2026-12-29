@@ -5,8 +5,22 @@
 *.swp
 .buildlog/
 .history
+.env
+*.iml
+.idea/
+**/__pycache__/
+**/.gradle/
 
+# Build outputs & binaries
+build/
+*.apk
+*.aab
+*.ap_
 
+# Backend local caches & downloaded weights (>100MB, downloaded on setup)
+backend/models/
+backend/cache/
+backend/.venv/
 
 # Flutter/Dart/Pub related
 **/doc/api/

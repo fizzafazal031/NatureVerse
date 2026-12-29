@@ -1,0 +1,999 @@
+{
+  "schema_version": 1,
+  "module": "plant_identification",
+  "total_classes": 44,
+  "natureverse_direct_matches": 20,
+  "datasets": [
+    {
+      "name": "Plants Classification",
+      "kaggle_slug": "marquis03/plants-classification",
+      "url": "https://www.kaggle.com/datasets/marquis03/plants-classification",
+      "owner": "Marquis03",
+      "license": "Apache 2.0",
+      "classes_count": 30
+    },
+    {
+      "name": "Flower Classification",
+      "kaggle_slug": "marquis03/flower-classification",
+      "url": "https://www.kaggle.com/datasets/marquis03/flower-classification",
+      "owner": "Marquis03",
+      "license": "Apache 2.0",
+      "classes_count": 14
+    }
+  ],
+  "excluded_datasets": [
+    {
+      "name": "House Plant Species",
+      "kaggle_slug": "kuchhbhi/house-plant-species",
+      "reason": "Excluded due to Unknown license."
+    }
+  ],
+  "classes": [
+    {
+      "class_id": "aloe_vera",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "aloevera",
+        "aloe vera",
+        "aloe_vera"
+      ],
+      "natureverse_key": "aloe_vera",
+      "in_natureverse_catalog": true,
+      "common_name": "Aloe Vera",
+      "scientific_name": "Aloe barbadensis miller",
+      "category": "Medicinal Plants",
+      "characteristics": "Stemless succulent forming a rosette of thick, fleshy, serrated green leaves filled with clear soothing gel.",
+      "habitat": "Arid and semi-arid regions; cultivated globally indoors and outdoors.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Bright indirect or filtered sunlight",
+        "Watering": "Water deeply only when soil is completely dry",
+        "Soil Type": "Sandy cactus mix",
+        "Benefits / Uses": "Soothing leaf gel used in skincare and traditional remedies."
+      }
+    },
+    {
+      "class_id": "astilbe",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "astilbe"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Astilbe (False Spirea)",
+      "scientific_name": "Astilbe chinensis",
+      "category": "Flowering Plants",
+      "characteristics": "Shade-tolerant herbaceous perennial with fern-like compound foliage and feathery plumed panicles of pink, red, or white flowers.",
+      "habitat": "Moist woodland borders and shaded gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Partial to full shade",
+        "Watering": "Keep soil consistently moist",
+        "Soil Type": "Rich humus-heavy soil",
+        "Benefits / Uses": "Ornamental shade garden perennial and dried plume arrangements."
+      }
+    },
+    {
+      "class_id": "banana",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "banana"
+      ],
+      "natureverse_key": "banana",
+      "in_natureverse_catalog": true,
+      "common_name": "Banana Plant",
+      "scientific_name": "Musa acuminata",
+      "category": "Fruit Plants",
+      "characteristics": "Giant herbaceous plant with a fleshy pseudostem and huge broad green leaves bearing hanging fruit bunches.",
+      "habitat": "Humid tropics and subtropics worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Frequent watering",
+        "Soil Type": "Rich moist well-draining soil",
+        "Benefits / Uses": "Major tropical fruit crop."
+      }
+    },
+    {
+      "class_id": "bell_pepper",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "peperchili",
+        "pepperchili",
+        "chili",
+        "bell pepper"
+      ],
+      "natureverse_key": "bell_pepper",
+      "in_natureverse_catalog": true,
+      "common_name": "Bell Pepper / Chili Plant",
+      "scientific_name": "Capsicum annuum",
+      "category": "Vegetable Plants",
+      "characteristics": "Bushy branching plant with smooth oval green leaves, white blossoms, and hollow sweet or spicy pods.",
+      "habitat": "Warm gardens and farms worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Water when top soil dries",
+        "Soil Type": "Fertile well-draining loam",
+        "Benefits / Uses": "Culinary vegetables and spices."
+      }
+    },
+    {
+      "class_id": "bellflower",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "bellflower",
+        "bellflowers",
+        "campanula"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Bellflower (Campanula)",
+      "scientific_name": "Campanula persicifolia",
+      "category": "Flowering Plants",
+      "characteristics": "Graceful flowering perennial bearing nodding or upward-facing bell-shaped violet-blue or white blossoms along slender stems.",
+      "habitat": "Meadows, rock gardens, and temperate borders.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sun to partial shade",
+        "Watering": "Moderate regular watering",
+        "Soil Type": "Well-draining fertile loam",
+        "Benefits / Uses": "Classic cottage-garden perennial attracting bees."
+      }
+    },
+    {
+      "class_id": "bilimbi",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "bilimbi"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Bilimbi",
+      "scientific_name": "Averrhoa bilimbi",
+      "category": "Fruit Plants",
+      "characteristics": "Small tropical tree bearing clustered glossy green cucumber-shaped acidic fruits directly along its trunk and branches.",
+      "habitat": "Humid tropical Southeast Asia and warm home gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular watering in warm weather",
+        "Soil Type": "Fertile well-draining loamy soil",
+        "Benefits / Uses": "Culinary souring agent, pickles, and traditional preserves."
+      }
+    },
+    {
+      "class_id": "black_eyed_susan",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "black_eyed_susan",
+        "black-eyed susan",
+        "black eyed susan"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Black-Eyed Susan",
+      "scientific_name": "Rudbeckia hirta",
+      "category": "Flowering Plants",
+      "characteristics": "Hairy herbaceous wildflower with golden-yellow ray petals surrounding a prominent dark brown cone center.",
+      "habitat": "Prairies, meadows, and sunny gardens across North America.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate; drought-tolerant once established",
+        "Soil Type": "Well-draining average soil",
+        "Benefits / Uses": "Pollinator garden perennial and cut flower."
+      }
+    },
+    {
+      "class_id": "calendula",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "calendula",
+        "pot marigold"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Calendula (Pot Marigold)",
+      "scientific_name": "Calendula officinalis",
+      "category": "Flowering Plants",
+      "characteristics": "Aromatic herbaceous flowering plant with lance-shaped sticky leaves and bright orange or golden-yellow daisy-like edible blossoms.",
+      "habitat": "Sunny borders, herb gardens, and temperate meadows.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Water when top soil dries slightly",
+        "Soil Type": "Well-draining average garden soil",
+        "Benefits / Uses": "Edible petals, herbal soothing salves, and companion planting."
+      }
+    },
+    {
+      "class_id": "california_poppy",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "california_poppy",
+        "california poppy"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "California Poppy",
+      "scientific_name": "Eschscholzia californica",
+      "category": "Flowering Plants",
+      "characteristics": "Delicate silky cup-shaped golden-orange wildflower above finely divided blue-green feathery foliage.",
+      "habitat": "Coastal dunes, open meadows, and dry sunny hillsides.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Low; very drought-tolerant once established",
+        "Soil Type": "Light sandy well-draining soil",
+        "Benefits / Uses": "Ornamental wildflower meadows and pollinator habitat."
+      }
+    },
+    {
+      "class_id": "cantaloupe",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "cantaloupe"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Cantaloupe",
+      "scientific_name": "Cucumis melo",
+      "category": "Fruit Plants",
+      "characteristics": "Trailing annual vine with rough lobed leaves and netted beige-skinned melons with sweet orange aromatic flesh.",
+      "habitat": "Warm sunny agricultural fields and gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Deep regular watering before fruit ripening",
+        "Soil Type": "Sandy fertile well-draining loam",
+        "Benefits / Uses": "Fresh sweet fruit rich in vitamins A and C."
+      }
+    },
+    {
+      "class_id": "carnation",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "carnation"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Carnation",
+      "scientific_name": "Dianthus caryophyllus",
+      "category": "Flowering Plants",
+      "characteristics": "Slender herbaceous perennial with narrow blue-green grass-like leaves and ruffled, clove-scented blossoms.",
+      "habitat": "Mediterranean regions and ornamental greenhouses worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Water when top soil dries slightly",
+        "Soil Type": "Well-draining neutral to slightly alkaline soil",
+        "Benefits / Uses": "Popular long-lasting cut flower and ornamental border plant."
+      }
+    },
+    {
+      "class_id": "cassava",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "cassava"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Cassava",
+      "scientific_name": "Manihot esculenta",
+      "category": "Vegetable Plants",
+      "characteristics": "Woody tropical shrub with palmate deeply lobed leaves grown for large starchy underground storage roots.",
+      "habitat": "Tropical and subtropical regions worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Low to moderate once established",
+        "Soil Type": "Light sandy-loam well-draining soil",
+        "Benefits / Uses": "Major tropical carbohydrate staple crop (tapioca/yuca)."
+      }
+    },
+    {
+      "class_id": "coconut_palm",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "coconut",
+        "coconut palm",
+        "coconut_palm"
+      ],
+      "natureverse_key": "coconut_palm",
+      "in_natureverse_catalog": true,
+      "common_name": "Coconut Palm",
+      "scientific_name": "Cocos nucifera",
+      "category": "Trees",
+      "characteristics": "Tall slender curving coastal palm topped with a crown of long pinnate fronds and large fibrous coconuts.",
+      "habitat": "Tropical coastlines and islands worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular rainfall or watering",
+        "Soil Type": "Sandy coastal soil",
+        "Benefits / Uses": "Food, coconut water, oil, and coir fiber."
+      }
+    },
+    {
+      "class_id": "coreopsis",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "coreopsis",
+        "tickseed"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Coreopsis (Tickseed)",
+      "scientific_name": "Coreopsis lanceolata",
+      "category": "Flowering Plants",
+      "characteristics": "Sun-loving clump-forming perennial producing abundant bright yellow ray flowers with toothed petals on slender stems.",
+      "habitat": "Open prairies, roadsides, and sunny flower beds.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Low to moderate watering",
+        "Soil Type": "Well-draining dry to medium soil",
+        "Benefits / Uses": "Long-blooming butterfly and pollinator garden favorite."
+      }
+    },
+    {
+      "class_id": "corn",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "corn"
+      ],
+      "natureverse_key": "corn",
+      "in_natureverse_catalog": true,
+      "common_name": "Corn (Maize)",
+      "scientific_name": "Zea mays",
+      "category": "Vegetable Plants",
+      "characteristics": "Tall grass crop with broad arching ribbon leaves, feathery top tassels, and kernel-filled ears wrapped in husks.",
+      "habitat": "Agricultural fields worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular watering during silking",
+        "Soil Type": "Deep fertile loamy soil",
+        "Benefits / Uses": "Major cereal grain and vegetable crop."
+      }
+    },
+    {
+      "class_id": "cucumber",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "cucumber"
+      ],
+      "natureverse_key": "cucumber",
+      "in_natureverse_catalog": true,
+      "common_name": "Cucumber",
+      "scientific_name": "Cucumis sativus",
+      "category": "Vegetable Plants",
+      "characteristics": "Hairy climbing vine with triangular lobed leaves, yellow flowers, and crisp cylindrical green fruits.",
+      "habitat": "Warm gardens and trellised greenhouses.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular watering",
+        "Soil Type": "Rich moist well-draining soil",
+        "Benefits / Uses": "Salads, fresh eating, and pickling."
+      }
+    },
+    {
+      "class_id": "daisy",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "common_daisy",
+        "common daisy",
+        "daisies",
+        "daisy"
+      ],
+      "natureverse_key": "daisy",
+      "in_natureverse_catalog": true,
+      "common_name": "Daisy",
+      "scientific_name": "Bellis perennis",
+      "category": "Flowering Plants",
+      "characteristics": "Low-growing flowering perennial with basal spoon-shaped leaves and white ray petals around a yellow disc.",
+      "habitat": "Lawns, meadows, and temperate gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate watering",
+        "Soil Type": "Well-draining soil",
+        "Benefits / Uses": "Groundcover, borders, and pollinator attraction."
+      }
+    },
+    {
+      "class_id": "dandelion",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "dandelion",
+        "dandelions"
+      ],
+      "natureverse_key": "dandelion",
+      "in_natureverse_catalog": true,
+      "common_name": "Dandelion",
+      "scientific_name": "Taraxacum officinale",
+      "category": "Flowering Plants",
+      "characteristics": "Rosette of deeply toothed leaves producing hollow stems topped with bright yellow composite florets and fluffy seed heads.",
+      "habitat": "Lawns, meadows, and roadsides worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sun to partial shade",
+        "Watering": "Adapts to natural rainfall",
+        "Soil Type": "Most soils",
+        "Benefits / Uses": "Early spring nectar source for bees and edible young greens."
+      }
+    },
+    {
+      "class_id": "eggplant",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "eggplant",
+        "aubergine",
+        "brinjal"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Eggplant (Brinjal)",
+      "scientific_name": "Solanum melongena",
+      "category": "Vegetable Plants",
+      "characteristics": "Broad-leaved warm-season shrub producing star-shaped purple blossoms and glossy purple, white, or striped fruits.",
+      "habitat": "Warm gardens and tropical/subtropical farms.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Even moisture during flowering and fruiting",
+        "Soil Type": "Rich organic well-draining loam",
+        "Benefits / Uses": "Versatile culinary vegetable."
+      }
+    },
+    {
+      "class_id": "galangal",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "galangal"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Galangal",
+      "scientific_name": "Alpinia galanga",
+      "category": "Medicinal Plants",
+      "characteristics": "Tall ginger-family herbaceous perennial with broad upright leaves and firm aromatic pale rhizomes.",
+      "habitat": "Tropical Southeast Asia and humid gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Partial shade to bright filtered sun",
+        "Watering": "Keep soil evenly moist",
+        "Soil Type": "Rich humus-heavy well-draining soil",
+        "Benefits / Uses": "Aromatic culinary spice and herbal medicine."
+      }
+    },
+    {
+      "class_id": "ginger",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "ginger"
+      ],
+      "natureverse_key": "ginger",
+      "in_natureverse_catalog": true,
+      "common_name": "Ginger",
+      "scientific_name": "Zingiber officinale",
+      "category": "Medicinal Plants",
+      "characteristics": "Reed-like leafy shoots with narrow lance-shaped green leaves rising from branched spicy underground rhizomes.",
+      "habitat": "Humid tropical and subtropical regions.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Partial shade",
+        "Watering": "Water regularly without waterlogging",
+        "Soil Type": "Rich well-draining soil",
+        "Benefits / Uses": "Culinary spice, herbal tea, and digestive remedies."
+      }
+    },
+    {
+      "class_id": "guava",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "guava"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Guava",
+      "scientific_name": "Psidium guajava",
+      "category": "Fruit Plants",
+      "characteristics": "Tropical evergreen shrub or small tree with opposite veined leaves, white stamen-rich blooms, and fragrant pink or white-fleshed fruit.",
+      "habitat": "Tropical and subtropical orchards worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate regular watering",
+        "Soil Type": "Adaptable well-draining loam",
+        "Benefits / Uses": "Vitamin-C-rich fresh fruit, juices, and jams."
+      }
+    },
+    {
+      "class_id": "iris",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "iris"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Iris",
+      "scientific_name": "Iris germanica",
+      "category": "Flowering Plants",
+      "characteristics": "Rhizomatous perennial with sword-shaped foliage and intricate orchid-like flowers featuring upright standards and drooping falls.",
+      "habitat": "Temperate gardens, meadows, and pond margins.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate; avoid waterlogged rhizomes",
+        "Soil Type": "Well-draining fertile loam",
+        "Benefits / Uses": "Classic ornamental garden perennial."
+      }
+    },
+    {
+      "class_id": "kale",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "kale"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Kale",
+      "scientific_name": "Brassica oleracea var. sabellica",
+      "category": "Vegetable Plants",
+      "characteristics": "Hardy biennial brassica grown for upright rosettes of curly or textured blue-green nutrient-dense leaves.",
+      "habitat": "Cool-season gardens and temperate farms.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sun to light shade",
+        "Watering": "Keep soil consistently moist",
+        "Soil Type": "Fertile organic loam",
+        "Benefits / Uses": "Nutrient-rich leafy green vegetable."
+      }
+    },
+    {
+      "class_id": "longbeans",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "longbeans",
+        "long beans",
+        "yardlong bean"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Yardlong Bean",
+      "scientific_name": "Vigna unguiculata subsp. sesquipedalis",
+      "category": "Vegetable Plants",
+      "characteristics": "Vigorous climbing legume vine with trifoliate leaves and slender hanging pods growing up to half a meter long.",
+      "habitat": "Warm tropical and subtropical gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular watering during pod growth",
+        "Soil Type": "Well-draining loamy soil",
+        "Benefits / Uses": "Crisp culinary stir-fry vegetable and nitrogen fixer."
+      }
+    },
+    {
+      "class_id": "mango",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "mango"
+      ],
+      "natureverse_key": "mango",
+      "in_natureverse_catalog": true,
+      "common_name": "Mango Tree",
+      "scientific_name": "Mangifera indica",
+      "category": "Fruit Plants",
+      "characteristics": "Large evergreen tropical tree with leathery lance-shaped leaves and sweet yellow-orange stone fruits.",
+      "habitat": "Tropical and subtropical regions worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Deep watering during dry fruit-set periods",
+        "Soil Type": "Deep well-draining loamy soil",
+        "Benefits / Uses": "Widely cultivated tropical fruit tree."
+      }
+    },
+    {
+      "class_id": "melon",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "melon",
+        "honeydew"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Honeydew / Sweet Melon",
+      "scientific_name": "Cucumis melo",
+      "category": "Fruit Plants",
+      "characteristics": "Sprawling vine with hairy rounded leaves, small yellow flowers, and smooth pale-green or yellow sweet-fleshed melons.",
+      "habitat": "Warm sunny arid to semi-arid fields.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate regular watering",
+        "Soil Type": "Warm sandy well-draining soil",
+        "Benefits / Uses": "Refreshing sweet dessert fruit."
+      }
+    },
+    {
+      "class_id": "orange",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "orange"
+      ],
+      "natureverse_key": "orange",
+      "in_natureverse_catalog": true,
+      "common_name": "Orange Tree",
+      "scientific_name": "Citrus sinensis",
+      "category": "Fruit Plants",
+      "characteristics": "Evergreen citrus tree with glossy oval leaves, fragrant white blossoms, and bright orange vitamin-C rich fruits.",
+      "habitat": "Subtropical and Mediterranean orchards.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Consistent moderate watering",
+        "Soil Type": "Well-draining sandy-loam soil",
+        "Benefits / Uses": "Fresh fruit, juice, and aromatic citrus zest."
+      }
+    },
+    {
+      "class_id": "papaya",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "papaya"
+      ],
+      "natureverse_key": "papaya",
+      "in_natureverse_catalog": true,
+      "common_name": "Papaya",
+      "scientific_name": "Carica papaya",
+      "category": "Fruit Plants",
+      "characteristics": "Fast-growing unbranched tropical trunk topped with deeply lobed palmate leaves and cluster-borne melon-like fruits.",
+      "habitat": "Tropical regions worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular watering with good drainage",
+        "Soil Type": "Rich fertile sandy loam",
+        "Benefits / Uses": "Sweet tropical fruit rich in papain enzyme."
+      }
+    },
+    {
+      "class_id": "pineapple",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "pineapple"
+      ],
+      "natureverse_key": "pineapple",
+      "in_natureverse_catalog": true,
+      "common_name": "Pineapple",
+      "scientific_name": "Ananas comosus",
+      "category": "Fruit Plants",
+      "characteristics": "Rosette of stiff, sword-shaped, spiny-edged leaves producing a central golden-brown scaly composite fruit.",
+      "habitat": "Tropical regions and warm gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate watering",
+        "Soil Type": "Sandy acidic well-draining soil",
+        "Benefits / Uses": "Sweet tropical fruit."
+      }
+    },
+    {
+      "class_id": "pomelo",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "pomelo"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Pomelo",
+      "scientific_name": "Citrus maxima",
+      "category": "Fruit Plants",
+      "characteristics": "Large citrus tree with winged leaf petioles, fragrant white blossoms, and thick-rinded grapefruit-sized sweet-tart fruits.",
+      "habitat": "Tropical and warm subtropical Asia.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular deep watering",
+        "Soil Type": "Fertile well-draining sandy loam",
+        "Benefits / Uses": "Fresh citrus fruit and candied peel."
+      }
+    },
+    {
+      "class_id": "rice",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "paddy",
+        "rice"
+      ],
+      "natureverse_key": "rice",
+      "in_natureverse_catalog": true,
+      "common_name": "Rice Plant",
+      "scientific_name": "Oryza sativa",
+      "category": "Vegetable Plants",
+      "characteristics": "Semi-aquatic cereal grass with narrow upright blades and drooping panicles of grain.",
+      "habitat": "Flooded paddies and wet tropical/subtropical lowlands.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "High moisture / flooded paddy conditions",
+        "Soil Type": "Clay-rich moisture-holding soil",
+        "Benefits / Uses": "Global staple cereal crop."
+      }
+    },
+    {
+      "class_id": "rose",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "rose",
+        "roses"
+      ],
+      "natureverse_key": "rose",
+      "in_natureverse_catalog": true,
+      "common_name": "Rose",
+      "scientific_name": "Rosa rubiginosa",
+      "category": "Flowering Plants",
+      "characteristics": "Woody perennial shrub with thorny stems, compound serrated leaves, and layered fragrant blooms.",
+      "habitat": "Temperate gardens and shrublands worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Water deeply at base regularly",
+        "Soil Type": "Rich well-draining loamy soil",
+        "Benefits / Uses": "Ornamental blooms, bouquets, and rosewater/perfumes."
+      }
+    },
+    {
+      "class_id": "shallot",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "shallot"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Shallot",
+      "scientific_name": "Allium cepa var. aggregatum",
+      "category": "Vegetable Plants",
+      "characteristics": "Clump-forming bulbous plant with slender hollow green shoots and coppery-red clustered culinary bulbs.",
+      "habitat": "Temperate and subtropical kitchen gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Light regular watering until bulbs mature",
+        "Soil Type": "Loose fertile well-draining soil",
+        "Benefits / Uses": "Delicate culinary allium flavor."
+      }
+    },
+    {
+      "class_id": "soybeans",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "soybeans",
+        "soybean"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Soybean",
+      "scientific_name": "Glycine max",
+      "category": "Vegetable Plants",
+      "characteristics": "Bushy legume crop with downy trifoliate leaves and fuzzy clusters of protein-rich seed pods.",
+      "habitat": "Temperate and subtropical farmland worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate watering during pod fill",
+        "Soil Type": "Fertile loamy well-draining soil",
+        "Benefits / Uses": "High-protein legume food, oil, and crop rotation nitrogen fixer."
+      }
+    },
+    {
+      "class_id": "spinach",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "spinach"
+      ],
+      "natureverse_key": "spinach",
+      "in_natureverse_catalog": true,
+      "common_name": "Spinach",
+      "scientific_name": "Spinacia oleracea",
+      "category": "Vegetable Plants",
+      "characteristics": "Low rosette of tender, smooth or crinkled dark-green oval leaves rich in iron and vitamins.",
+      "habitat": "Cool-season gardens worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sun to partial shade",
+        "Watering": "Keep soil moist",
+        "Soil Type": "Rich fertile soil",
+        "Benefits / Uses": "Nutritious leafy green vegetable."
+      }
+    },
+    {
+      "class_id": "sunflower",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "sunflower",
+        "sunflowers"
+      ],
+      "natureverse_key": "sunflower",
+      "in_natureverse_catalog": true,
+      "common_name": "Sunflower",
+      "scientific_name": "Helianthus annuus",
+      "category": "Flowering Plants",
+      "characteristics": "Tall annual plant with rough hairy stems, broad leaves, and a large radiant yellow flower head.",
+      "habitat": "Open sunny plains and agricultural fields worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Water deeply during growth",
+        "Soil Type": "Fertile well-draining soil",
+        "Benefits / Uses": "Edible seeds, cooking oil, and pollinator support."
+      }
+    },
+    {
+      "class_id": "sweetpotatoes",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "sweetpotatoes",
+        "sweet potato",
+        "sweet_potato"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Sweet Potato",
+      "scientific_name": "Ipomoea batatas",
+      "category": "Vegetable Plants",
+      "characteristics": "Spreading trailing vine with heart-shaped leaves and nutrient-dense orange, purple, or white starchy tuberous roots.",
+      "habitat": "Warm gardens and tropical/subtropical farms.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate watering; drought tolerant once established",
+        "Soil Type": "Loose sandy well-draining soil",
+        "Benefits / Uses": "Vitamins, fiber, and edible greens."
+      }
+    },
+    {
+      "class_id": "tobacco",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "tobacco"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Tobacco Plant",
+      "scientific_name": "Nicotiana tabacum",
+      "category": "Outdoor Plants",
+      "characteristics": "Stout herbaceous plant with broad sticky ovate leaves and terminal clusters of trumpet-shaped pink or white flowers.",
+      "habitat": "Warm agricultural regions worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Regular moderate watering",
+        "Soil Type": "Fertile well-draining soil",
+        "Benefits / Uses": "Agricultural industrial crop and botanical model species."
+      }
+    },
+    {
+      "class_id": "tulip",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "tulip",
+        "tulips"
+      ],
+      "natureverse_key": "tulip",
+      "in_natureverse_catalog": true,
+      "common_name": "Tulip",
+      "scientific_name": "Tulipa gesneriana",
+      "category": "Flowering Plants",
+      "characteristics": "Spring-blooming bulbous perennial with smooth strap-like leaves and cup-shaped colorful flowers.",
+      "habitat": "Temperate gardens and cultivated flower fields.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Moderate watering during spring growth",
+        "Soil Type": "Well-draining sandy-loam soil",
+        "Benefits / Uses": "Ornamental spring garden beds and cut flowers."
+      }
+    },
+    {
+      "class_id": "turmeric",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "curcuma",
+        "turmeric"
+      ],
+      "natureverse_key": "turmeric",
+      "in_natureverse_catalog": true,
+      "common_name": "Turmeric",
+      "scientific_name": "Curcuma longa",
+      "category": "Medicinal Plants",
+      "characteristics": "Broad, ribbed tropical green leaves growing from bright orange-yellow aromatic underground rhizomes.",
+      "habitat": "Tropical South and Southeast Asia.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Partial shade to warm sun",
+        "Watering": "Keep soil evenly moist",
+        "Soil Type": "Rich loose loamy soil",
+        "Benefits / Uses": "Culinary spice and traditional herbal wellness."
+      }
+    },
+    {
+      "class_id": "water_lily",
+      "source_dataset": "marquis03/flower-classification",
+      "raw_aliases": [
+        "water_lily",
+        "water lily",
+        "water lilies",
+        "water_lilies"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Water Lily",
+      "scientific_name": "Nymphaea alba",
+      "category": "Flowering Plants",
+      "characteristics": "Aquatic perennial with notched circular floating lily pads and star-shaped white, pink, or yellow blossoms.",
+      "habitat": "Freshwater ponds, calm lakes, and water gardens.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Grown submerged in calm shallow water",
+        "Soil Type": "Heavy clay aquatic pond soil",
+        "Benefits / Uses": "Aquatic pond ornamentals and wildlife shelter."
+      }
+    },
+    {
+      "class_id": "waterapple",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "waterapple",
+        "water apple",
+        "water_apple"
+      ],
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Water Apple (Rose Apple)",
+      "scientific_name": "Syzygium aqueum",
+      "category": "Fruit Plants",
+      "characteristics": "Tropical evergreen tree with glossy elliptical leaves and crisp bell-shaped rosy-pink watery fruits.",
+      "habitat": "Humid tropical Southeast Asia and home orchards.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sun to light shade",
+        "Watering": "Consistent soil moisture",
+        "Soil Type": "Rich well-draining loam",
+        "Benefits / Uses": "Refreshing crisp tropical fruit."
+      }
+    },
+    {
+      "class_id": "watermelon",
+      "source_dataset": "marquis03/plants-classification",
+      "raw_aliases": [
+        "watermelon"
+      ],
+      "natureverse_key": "watermelon",
+      "in_natureverse_catalog": true,
+      "common_name": "Watermelon",
+      "scientific_name": "Citrullus lanatus",
+      "category": "Fruit Plants",
+      "characteristics": "Sprawling annual vine with deeply lobed leaves and large striped green melons with sweet red watery flesh.",
+      "habitat": "Warm sandy fields worldwide.",
+      "details": {
+        "Kingdom": "Plantae",
+        "Sunlight": "Full sunlight",
+        "Watering": "Deep regular watering before ripening",
+        "Soil Type": "Sandy well-draining soil",
+        "Benefits / Uses": "Refreshing summer fruit."
+      }
+    }
+  ],
+  "negative_class": {
+    "class_id": "not_a_plant",
+    "common_name": "Not a Supported Plant",
+    "scientific_name": "",
+    "category": "Unsupported"
+  }
+}

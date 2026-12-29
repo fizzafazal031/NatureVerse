@@ -1,0 +1,1652 @@
+{
+  "schema_version": 1,
+  "module": "animal_identification",
+  "total_animal_classes": 90,
+  "natureverse_direct_matches": 63,
+  "datasets": [
+    {
+      "name": "Animal Image Dataset (90 Different Animals)",
+      "kaggle_slug": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "url": "https://www.kaggle.com/datasets/iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "owner": "Sourav Banerjee",
+      "license": "CC0: Public Domain / Open Research",
+      "classes_count": 90
+    },
+    {
+      "name": "Plants & Flower Classification (Negative Non-Animal Samples Only)",
+      "kaggle_slug": "marquis03/flower-classification",
+      "url": "https://www.kaggle.com/datasets/marquis03/flower-classification",
+      "owner": "Marquis03",
+      "license": "Apache 2.0",
+      "classes_count": 14
+    }
+  ],
+  "negative_class": {
+    "class_id": "not_an_animal",
+    "common_name": "Not a Supported Animal",
+    "scientific_name": "",
+    "category": "Unsupported"
+  },
+  "classes": [
+    {
+      "class_id": "antelope",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Antelope",
+      "scientific_name": "Antilope cervicapra",
+      "category": "Wild Animals",
+      "characteristics": "Graceful swift-running ruminant with slender legs, a tan-and-white coat, and ringed curved horns.",
+      "habitat": "Open savannas, grasslands, and dry plains.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "10–15 years",
+        "Conservation Status": "Near Threatened / Least Concern",
+        "Behavior": "Forms alert herds capable of high-speed bounding leaps."
+      }
+    },
+    {
+      "class_id": "badger",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Badger",
+      "scientific_name": "Meles meles",
+      "category": "Wild Animals",
+      "characteristics": "Stocky burrowing mammal with distinctive black-and-white striped facial markings and strong digging claws.",
+      "habitat": "Woodlands, hedgerows, and meadows.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "8–14 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Nocturnal burrower living in extensive underground setts."
+      }
+    },
+    {
+      "class_id": "bat",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "bat",
+      "in_natureverse_catalog": true,
+      "common_name": "Fruit Bat / Microbat",
+      "scientific_name": "Pteropus vampyrus",
+      "category": "Wild Animals",
+      "characteristics": "Only mammal capable of true sustained flight, with leathery wing membranes stretched across elongated fingers.",
+      "habitat": "Caves, hollow trees, and tropical forests worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Insects, nectar, or fruit (species-dependent)",
+        "Lifespan": "10–20 years",
+        "Behavior": "Nocturnal flyer using echolocation or keen night vision.",
+        "Conservation Status": "Species-dependent"
+      }
+    },
+    {
+      "class_id": "bear",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "brown_bear",
+      "in_natureverse_catalog": true,
+      "common_name": "Brown Bear",
+      "scientific_name": "Ursus arctos",
+      "category": "Wild Animals",
+      "characteristics": "Massive heavy-bodied bear with thick brown fur, shoulder hump, and strong digging claws.",
+      "habitat": "Northern forests, tundra, and mountain ranges.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "20–30 years",
+        "Behavior": "Largely solitary; many populations hibernate in winter.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "bee",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "honeybee",
+      "in_natureverse_catalog": true,
+      "common_name": "Honey Bee",
+      "scientific_name": "Apis mellifera",
+      "category": "Insects",
+      "characteristics": "Fuzzy golden-brown and black banded bee equipped with pollen baskets on hind legs.",
+      "habitat": "Flowering meadows, orchards, farms, and hives.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Nectar and pollen",
+        "Lifespan": "Worker: 4–6 weeks in summer",
+        "Behavior": "Vital pollinator communicating flower directions via waggle dances.",
+        "Conservation Status": "Species-dependent"
+      }
+    },
+    {
+      "class_id": "beetle",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "beetle",
+      "in_natureverse_catalog": true,
+      "common_name": "Beetle",
+      "scientific_name": "Scarabaeus sacer",
+      "category": "Insects",
+      "characteristics": "Hard-shelled insect whose front wings form protective armored cases (elytra) meeting down the back.",
+      "habitat": "Forests, soil, deserts, and gardens worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Varies by species",
+        "Lifespan": "Months to years",
+        "Behavior": "Largest insect order on Earth.",
+        "Conservation Status": "Species-dependent"
+      }
+    },
+    {
+      "class_id": "bison",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "American Bison",
+      "scientific_name": "Bison bison",
+      "category": "Wild Animals",
+      "characteristics": "Massive shaggy bovid with a humped shoulder, broad bearded head, and short curved horns.",
+      "habitat": "Temperate grasslands and prairies.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "15–20 years",
+        "Conservation Status": "Near Threatened",
+        "Behavior": "Migratory grazer living in structured seasonal herds."
+      }
+    },
+    {
+      "class_id": "boar",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Wild Boar",
+      "scientific_name": "Sus scrofa",
+      "category": "Wild Animals",
+      "characteristics": "Bristled wild swine with a sturdy muscular build, wedge-shaped snout, and upward-curving tusks.",
+      "habitat": "Deciduous forests, reedbeds, and scrublands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "10–14 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Highly adaptable forager active mainly at dusk and night."
+      }
+    },
+    {
+      "class_id": "butterfly",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "butterfly",
+      "in_natureverse_catalog": true,
+      "common_name": "Monarch Butterfly",
+      "scientific_name": "Danaus plexippus",
+      "category": "Insects",
+      "characteristics": "Large flying insect with vivid orange wings veined in black and bordered with white spots.",
+      "habitat": "Meadows, gardens, fields, and migration corridors.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Nectar as adult (caterpillars eat milkweed)",
+        "Lifespan": "2–6 weeks (migrating generation up to 8 months)",
+        "Behavior": "Undergoes complete metamorphosis from caterpillar and chrysalis.",
+        "Conservation Status": "Species-dependent"
+      }
+    },
+    {
+      "class_id": "cat",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "cat",
+      "in_natureverse_catalog": true,
+      "common_name": "Domestic Cat",
+      "scientific_name": "Felis catus",
+      "category": "Pet Animals",
+      "characteristics": "Agile small feline with retractable claws, vertical pupils, sensitive whiskers, and soft patterned fur.",
+      "habitat": "Human homes and neighborhoods worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "12–18 years",
+        "Behavior": "Independent, playful, and skilled nocturnal hunter.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "caterpillar",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Caterpillar",
+      "scientific_name": "Lepidoptera larva",
+      "category": "Insects",
+      "characteristics": "Segmented soft-bodied larval stage of butterflies and moths with true thoracic legs and gripping prolegs.",
+      "habitat": "Host leaves, gardens, and meadows worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "Weeks before pupation",
+        "Conservation Status": "Not Evaluated",
+        "Behavior": "Feeds steadily on host foliage before undergoing metamorphosis into a chrysalis or cocoon."
+      }
+    },
+    {
+      "class_id": "chimpanzee",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "chimpanzee",
+      "in_natureverse_catalog": true,
+      "common_name": "Chimpanzee",
+      "scientific_name": "Pan troglodytes",
+      "category": "Wild Animals",
+      "characteristics": "Intelligent dark-furred great ape with expressive ears and dexterous hands capable of tool use.",
+      "habitat": "Tropical rainforests and wooded savannas of Africa.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "35–45 years",
+        "Behavior": "Highly social; lives in complex communities.",
+        "Conservation Status": "Endangered"
+      }
+    },
+    {
+      "class_id": "cockroach",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Cockroach",
+      "scientific_name": "Periplaneta americana",
+      "category": "Insects",
+      "characteristics": "Flattened oval insect with long sweeping antennae, spiny running legs, and leathery forewings.",
+      "habitat": "Warm humid crevices, forests, and urban buildings.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "1–2 years",
+        "Conservation Status": "Not Evaluated",
+        "Behavior": "Fast nocturnal scavenger with resilient sensory hairs."
+      }
+    },
+    {
+      "class_id": "cow",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "cow",
+      "in_natureverse_catalog": true,
+      "common_name": "Cattle (Cow)",
+      "scientific_name": "Bos taurus",
+      "category": "Farm Animals",
+      "characteristics": "Large domesticated ruminant with cloven hooves, broad muzzle, and spotted, brown, black, or white coat.",
+      "habitat": "Pastures, farms, and grasslands worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "15–20 years",
+        "Behavior": "Docile herd grazer with a four-chambered stomach.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "coyote",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Coyote",
+      "scientific_name": "Canis latrans",
+      "category": "Wild Animals",
+      "characteristics": "Slender wild canid with pointed ears, a narrow muzzle, mottled gray-brown fur, and a bushy black-tipped tail.",
+      "habitat": "Prairies, deserts, forests, and suburban edges.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "10–14 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Communicates through yips and howls while hunting singly or in pairs."
+      }
+    },
+    {
+      "class_id": "crab",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "crab",
+      "in_natureverse_catalog": true,
+      "common_name": "Crab",
+      "scientific_name": "Cancer pagurus",
+      "category": "Crustaceans & Mollusks",
+      "characteristics": "Broad armored crustacean with ten legs including a pair of strong pincer claws.",
+      "habitat": "Rocky shores, sandy beaches, reefs, and mangroves.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "3–15 years",
+        "Behavior": "Walks sideways and molts its exoskeleton as it grows.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "crow",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "crow",
+      "in_natureverse_catalog": true,
+      "common_name": "Crow / Raven",
+      "scientific_name": "Corvus splendens",
+      "category": "Birds",
+      "characteristics": "Glossy black corvid with a sturdy beak, keen intelligence, and strong social memory.",
+      "habitat": "Forests, coastlines, farmlands, and cities.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "7–15 years",
+        "Behavior": "Capable of tool use and facial recognition.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "deer",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "deer",
+      "in_natureverse_catalog": true,
+      "common_name": "Red Deer",
+      "scientific_name": "Cervus elaphus",
+      "category": "Wild Animals",
+      "characteristics": "Graceful hoofed mammal with reddish-brown coat; stags grow branching antlers shed annually.",
+      "habitat": "Temperate forests, moorlands, and meadows.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "10–15 years",
+        "Behavior": "Social browser active at dawn and dusk.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "dog",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "dog",
+      "in_natureverse_catalog": true,
+      "common_name": "Domestic Dog",
+      "scientific_name": "Canis lupus familiaris",
+      "category": "Pet Animals",
+      "characteristics": "Domesticated canine companion exhibiting diverse coat colors, ear shapes, and breeds with keen smell.",
+      "habitat": "Human homes and environments worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "10–15 years",
+        "Behavior": "Loyal, social, and highly trainable companion.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "dolphin",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "dolphin",
+      "in_natureverse_catalog": true,
+      "common_name": "Bottlenose Dolphin",
+      "scientific_name": "Tursiops truncatus",
+      "category": "Aquatic Animals",
+      "characteristics": "Sleek gray marine mammal with a curved dorsal fin, blowhole, and distinct smiling rostrum.",
+      "habitat": "Temperate and tropical oceans worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (fish, squid)",
+        "Lifespan": "20–50 years",
+        "Behavior": "Highly social pod swimmer using echolocation.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "donkey",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "donkey",
+      "in_natureverse_catalog": true,
+      "common_name": "Donkey",
+      "scientific_name": "Equus africanus asinus",
+      "category": "Farm Animals",
+      "characteristics": "Sturdy long-eared equine with a short upright mane and tufted tail.",
+      "habitat": "Farms and arid regions worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "25–40 years",
+        "Behavior": "Sure-footed, calm, and enduring pack animal.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "dragonfly",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "dragonfly",
+      "in_natureverse_catalog": true,
+      "common_name": "Dragonfly",
+      "scientific_name": "Anax junius",
+      "category": "Insects",
+      "characteristics": "Slender aerial insect with huge wrap-around compound eyes and two pairs of long transparent net-veined wings.",
+      "habitat": "Ponds, lakes, streams, and wetlands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (mosquitoes, flies)",
+        "Lifespan": "Several months as adult",
+        "Behavior": "Acrobatic flyer capable of hovering and flying backward.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "duck",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "duck",
+      "in_natureverse_catalog": true,
+      "common_name": "Duck",
+      "scientific_name": "Anas platyrhynchos",
+      "category": "Farm Animals",
+      "characteristics": "Waterfowl with a broad flattened bill, webbed feet, and waterproof oiled plumage.",
+      "habitat": "Ponds, wetlands, rivers, and farms.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "5–10 years",
+        "Behavior": "Dabbling or diving swimmer.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "eagle",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "eagle",
+      "in_natureverse_catalog": true,
+      "common_name": "Golden / Bald Eagle",
+      "scientific_name": "Aquila chrysaetos",
+      "category": "Birds",
+      "characteristics": "Powerful raptor with broad wings, hooked tearing beak, sharp talons, and extraordinary eyesight.",
+      "habitat": "Mountains, cliffs, forests, and open valleys.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "20–30 years",
+        "Behavior": "Soars on thermal updrafts to spot prey from afar.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "elephant",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "elephant",
+      "in_natureverse_catalog": true,
+      "common_name": "African Elephant",
+      "scientific_name": "Loxodonta africana",
+      "category": "Wild Animals",
+      "characteristics": "Largest land mammal with massive fan-like ears, long prehensile trunk, and curved ivory tusks.",
+      "habitat": "African savannas, forests, and river valleys.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "60–70 years",
+        "Behavior": "Highly intelligent, lives in matriarchal herds.",
+        "Conservation Status": "Endangered"
+      }
+    },
+    {
+      "class_id": "flamingo",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "flamingo",
+      "in_natureverse_catalog": true,
+      "common_name": "Flamingo",
+      "scientific_name": "Phoenicopterus roseus",
+      "category": "Birds",
+      "characteristics": "Tall wading bird with stilt-like legs, S-curved neck, pink plumage, and downward-bent filter-feeding bill.",
+      "habitat": "Shallow lagoons, mudflats, and salt lakes.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore (algae, brine shrimp)",
+        "Lifespan": "20–30 years",
+        "Behavior": "Often rests standing on one leg in large flocks.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "fly",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "House / True Fly",
+      "scientific_name": "Musca domestica",
+      "category": "Insects",
+      "characteristics": "Small agile winged insect featuring large reddish compound eyes and a single pair of membranous wings.",
+      "habitat": "Globally distributed near vegetation and settlements.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "2–4 weeks",
+        "Conservation Status": "Not Evaluated",
+        "Behavior": "Performs rapid aerial maneuvers using tiny balancing halteres."
+      }
+    },
+    {
+      "class_id": "fox",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "red_fox",
+      "in_natureverse_catalog": true,
+      "common_name": "Red Fox",
+      "scientific_name": "Vulpes vulpes",
+      "category": "Wild Animals",
+      "characteristics": "Slender wild canine with rusty-red fur, white-tipped bushy tail, and black-backed pointed ears.",
+      "habitat": "Forests, grasslands, farmlands, and suburban edges.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "2–5 years in the wild",
+        "Behavior": "Clever crepuscular hunter with keen hearing.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "goat",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "goat",
+      "in_natureverse_catalog": true,
+      "common_name": "Goat",
+      "scientific_name": "Capra hircus",
+      "category": "Farm Animals",
+      "characteristics": "Sure-footed horned or hornless ruminant with horizontal slit pupils and often a chin beard.",
+      "habitat": "Farms, hills, and rocky terrain.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "10–15 years",
+        "Behavior": "Curious, agile climber and browser.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "goldfish",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "goldfish",
+      "in_natureverse_catalog": true,
+      "common_name": "Goldfish",
+      "scientific_name": "Carassius auratus",
+      "category": "Fish",
+      "characteristics": "Domesticated freshwater carp with metallic orange-gold scales and flowing fins.",
+      "habitat": "Freshwater ponds and aquariums.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "10–15 years",
+        "Behavior": "Recognizes feeding routines and owners.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "goose",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Goose",
+      "scientific_name": "Anser anser",
+      "category": "Birds",
+      "characteristics": "Large waterfowl with webbed feet, a broad orange bill, and long neck suited for grazing and long migrations.",
+      "habitat": "Wetlands, lakeshores, grasslands, and farms.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "15–25 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Flies in V-formations during seasonal migration."
+      }
+    },
+    {
+      "class_id": "gorilla",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "gorilla",
+      "in_natureverse_catalog": true,
+      "common_name": "Gorilla",
+      "scientific_name": "Gorilla gorilla",
+      "category": "Wild Animals",
+      "characteristics": "Largest living primate with broad chest, dark fur, expressive face, and silver-backed mature males.",
+      "habitat": "Tropical rainforests of central Africa.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "35–40 years",
+        "Behavior": "Intelligent, gentle troop-living great ape.",
+        "Conservation Status": "Critically Endangered"
+      }
+    },
+    {
+      "class_id": "grasshopper",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "grasshopper",
+      "in_natureverse_catalog": true,
+      "common_name": "Grasshopper",
+      "scientific_name": "Locusta migratoria",
+      "category": "Insects",
+      "characteristics": "Green or brown herbivorous insect with enlarged muscular hind legs built for powerful leaping.",
+      "habitat": "Grasslands, meadows, and fields.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "2–6 months",
+        "Behavior": "Produces chirping sounds by rubbing legs against wings.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "hamster",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "hamster",
+      "in_natureverse_catalog": true,
+      "common_name": "Hamster",
+      "scientific_name": "Mesocricetus auratus",
+      "category": "Pet Animals",
+      "characteristics": "Compact golden or patterned rodent with tiny round ears, short tail, and expandable cheek pouches.",
+      "habitat": "Domestic habitats (wild ancestors in arid steppes).",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "2–3 years",
+        "Behavior": "Crepuscular and nocturnal burrower.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "hare",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "rabbit",
+      "in_natureverse_catalog": true,
+      "common_name": "Rabbit",
+      "scientific_name": "Oryctolagus cuniculus",
+      "category": "Pet Animals",
+      "characteristics": "Soft-furred small mammal with long upright or lopped ears, twitching nose, and strong hopping hind legs.",
+      "habitat": "Meadows, burrows, and domestic homes.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "8–12 years",
+        "Behavior": "Alert social grazer whose teeth grow continuously.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "hedgehog",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "hedgehog",
+      "in_natureverse_catalog": true,
+      "common_name": "Hedgehog",
+      "scientific_name": "Erinaceus europaeus",
+      "category": "Wild Animals",
+      "characteristics": "Small nocturnal mammal covered in protective keratin spines that curls into a tight ball when threatened.",
+      "habitat": "Hedgerows, gardens, and woodlands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Insectivore / Omnivore",
+        "Lifespan": "4–7 years",
+        "Behavior": "Forages for insects and snails at night.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "hippopotamus",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "hippopotamus",
+      "in_natureverse_catalog": true,
+      "common_name": "Hippopotamus",
+      "scientific_name": "Hippopotamus amphibius",
+      "category": "Wild Animals",
+      "characteristics": "Huge barrel-shaped semi-aquatic mammal with hairless gray skin and enormous tusk-like canine teeth.",
+      "habitat": "Rivers, lakes, and wetlands of sub-Saharan Africa.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "40–50 years",
+        "Behavior": "Spends days submerged in water and grazes on land at night.",
+        "Conservation Status": "Vulnerable"
+      }
+    },
+    {
+      "class_id": "hornbill",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Hornbill",
+      "scientific_name": "Buceros bicornis",
+      "category": "Birds",
+      "characteristics": "Distinctive tropical bird characterized by a large curved bill often topped by a hollow casque.",
+      "habitat": "Tropical rainforests and tall canopy woodlands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "25–40 years",
+        "Conservation Status": "Vulnerable",
+        "Behavior": "Nests inside sealed tree cavities where the male feeds the sheltered female and chicks."
+      }
+    },
+    {
+      "class_id": "horse",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "horse",
+      "in_natureverse_catalog": true,
+      "common_name": "Horse",
+      "scientific_name": "Equus ferus caballus",
+      "category": "Farm Animals",
+      "characteristics": "Muscular hooved mammal with a long flowing mane and tail, sleek coat, and elongated face.",
+      "habitat": "Pastures, grasslands, and stables worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "25–30 years",
+        "Behavior": "Fast social herd animal capable of sleeping standing up.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "hummingbird",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "hummingbird",
+      "in_natureverse_catalog": true,
+      "common_name": "Hummingbird",
+      "scientific_name": "Archilochus colubris",
+      "category": "Birds",
+      "characteristics": "Tiny iridescent bird with a needle-thin nectar-sipping bill and wings beating rapidly in figure-eight motion.",
+      "habitat": "Flower gardens and woodlands of the Americas.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Nectar and tiny insects",
+        "Lifespan": "3–5 years",
+        "Behavior": "Only birds capable of sustained hovering and backward flight.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "hyena",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Spotted Hyena",
+      "scientific_name": "Crocuta crocuta",
+      "category": "Wild Animals",
+      "characteristics": "Powerful African carnivore with sloped back, spotted sandy coat, and exceptionally strong jaws.",
+      "habitat": "Savannas, bushlands, and semi-arid grasslands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "12–20 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Lives in female-dominated clans using whoops and laughs to coordinate."
+      }
+    },
+    {
+      "class_id": "jellyfish",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "jellyfish",
+      "in_natureverse_catalog": true,
+      "common_name": "Moon Jellyfish",
+      "scientific_name": "Aurelia aurita",
+      "category": "Aquatic Animals",
+      "characteristics": "Translucent bell-shaped marine invertebrate with trailing stinging tentacles and radial symmetry.",
+      "habitat": "Oceans and coastal waters worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (plankton, small fish)",
+        "Lifespan": "Months to 2 years",
+        "Behavior": "Propels gently by pulsing its gelatinous bell.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "kangaroo",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "kangaroo",
+      "in_natureverse_catalog": true,
+      "common_name": "Red Kangaroo",
+      "scientific_name": "Osphranter rufus",
+      "category": "Wild Animals",
+      "characteristics": "Largest marsupial with powerful hind legs for hopping, a muscular balancing tail, and front pouch.",
+      "habitat": "Open plains and arid grasslands of Australia.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "15–20 years",
+        "Behavior": "Lives in social mobs; bounds efficiently at high speed.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "koala",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "koala",
+      "in_natureverse_catalog": true,
+      "common_name": "Koala",
+      "scientific_name": "Phascolarctos cinereus",
+      "category": "Wild Animals",
+      "characteristics": "Tree-dwelling gray marsupial with large fluffy ears, a broad dark nose, and strong climbing claws.",
+      "habitat": "Eucalyptus woodlands of eastern Australia.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore (eucalyptus leaves)",
+        "Lifespan": "13–18 years",
+        "Behavior": "Sleeps up to 18 hours a day in tree forks.",
+        "Conservation Status": "Vulnerable"
+      }
+    },
+    {
+      "class_id": "ladybugs",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "ladybug",
+      "in_natureverse_catalog": true,
+      "common_name": "Ladybug (Ladybird)",
+      "scientific_name": "Coccinella septempunctata",
+      "category": "Insects",
+      "characteristics": "Tiny dome-shaped glossy red or orange beetle dotted with black spots.",
+      "habitat": "Gardens, meadows, and agricultural crops.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (aphids and scale insects)",
+        "Lifespan": "About 1 year",
+        "Behavior": "Beneficial garden predator protecting plants from aphids.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "leopard",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "leopard",
+      "in_natureverse_catalog": true,
+      "common_name": "Leopard",
+      "scientific_name": "Panthera pardus",
+      "category": "Wild Animals",
+      "characteristics": "Agile spotted big cat with rosette markings on a golden coat and strong tree-climbing ability.",
+      "habitat": "Forests, savannas, and mountains across Africa and Asia.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "12–17 years",
+        "Behavior": "Solitary, stealthy, often hauls prey into trees.",
+        "Conservation Status": "Vulnerable"
+      }
+    },
+    {
+      "class_id": "lion",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "lion",
+      "in_natureverse_catalog": true,
+      "common_name": "Lion",
+      "scientific_name": "Panthera leo",
+      "category": "Wild Animals",
+      "characteristics": "Large muscular tawny cat; males display a thick dark or golden mane around the head and neck.",
+      "habitat": "Sub-Saharan African savannas and grasslands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "10–15 years in the wild",
+        "Behavior": "Social big cat living in prides.",
+        "Conservation Status": "Vulnerable"
+      }
+    },
+    {
+      "class_id": "lizard",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "gecko",
+      "in_natureverse_catalog": true,
+      "common_name": "Gecko",
+      "scientific_name": "Hemidactylus frenatus",
+      "category": "Reptiles",
+      "characteristics": "Small agile lizard with soft granular skin and microscopic toe lamellae allowing vertical wall climbing.",
+      "habitat": "Tropical forests, rocks, and warm homes.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Insectivore",
+        "Lifespan": "5–10 years",
+        "Behavior": "Mostly nocturnal vocal lizard.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "lobster",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Lobster",
+      "scientific_name": "Homarus americanus",
+      "category": "Crustaceans & Mollusks",
+      "characteristics": "Large marine crustacean with a segmented armored shell, five pairs of legs, and two prominent pincer claws.",
+      "habitat": "Rocky coastal ocean floors and cold seabed crevices.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "30–50+ years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Nocturnal bottom dweller that molts its exoskeleton as it grows."
+      }
+    },
+    {
+      "class_id": "mosquito",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Mosquito",
+      "scientific_name": "Culicidae family",
+      "category": "Insects",
+      "characteristics": "Slender-bodied fly with narrow scaled wings, long thin legs, and a needle-like proboscis.",
+      "habitat": "Wetlands, standing freshwater edges, and warm humid regions.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Nectar (both sexes); females also take blood meals",
+        "Lifespan": "2–6 weeks",
+        "Conservation Status": "Not Evaluated",
+        "Behavior": "Breeds in calm water where aquatic larvae develop."
+      }
+    },
+    {
+      "class_id": "moth",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Moth",
+      "scientific_name": "Heterocera suborder",
+      "category": "Insects",
+      "characteristics": "Feathery-antennae lepidopteran typically bearing muted camoflaged scaled wings folded flat at rest.",
+      "habitat": "Forests, meadows, and gardens worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore (nectar/sap)",
+        "Lifespan": "Weeks to months",
+        "Conservation Status": "Not Evaluated",
+        "Behavior": "Predominantly nocturnal pollinator drawn to moonlight and night blooms."
+      }
+    },
+    {
+      "class_id": "mouse",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Mouse",
+      "scientific_name": "Mus musculus",
+      "category": "Pet Animals",
+      "characteristics": "Small agile rodent with rounded ears, pointed snout, whiskers, and a long slender nearly hairless tail.",
+      "habitat": "Fields, burrows, woodlands, and human dwellings.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "1.5–3 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Quick nocturnal forager and climber with keen hearing and smell."
+      }
+    },
+    {
+      "class_id": "octopus",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "octopus",
+      "in_natureverse_catalog": true,
+      "common_name": "Common Octopus",
+      "scientific_name": "Octopus vulgaris",
+      "category": "Aquatic Animals",
+      "characteristics": "Soft-bodied cephalopod with bulbous mantle, eight suction-cupped arms, and rapid color-changing chromatophores.",
+      "habitat": "Coral reefs, rocky seafloors, and tide pools.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (crabs, shellfish)",
+        "Lifespan": "1–2 years",
+        "Behavior": "Highly intelligent camouflage master.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "okapi",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Okapi",
+      "scientific_name": "Okapia johnstoni",
+      "category": "Wild Animals",
+      "characteristics": "Elusive forest giraffe relative with velvety reddish-brown coat and striking zebra-like striped legs.",
+      "habitat": "Dense tropical rainforests of Central Africa.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "20–30 years",
+        "Conservation Status": "Endangered",
+        "Behavior": "Solitary browser using a long prehensile tongue to strip forest leaves."
+      }
+    },
+    {
+      "class_id": "orangutan",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Orangutan",
+      "scientific_name": "Pongo pygmaeus",
+      "category": "Wild Animals",
+      "characteristics": "Arboreal great ape distinguished by long shaggy reddish-orange hair and exceptionally long grasping arms.",
+      "habitat": "Tropical peat-swamp and lowland rainforests of Borneo and Sumatra.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Frugivore / Omnivore",
+        "Lifespan": "35–45 years",
+        "Conservation Status": "Critically Endangered",
+        "Behavior": "Spends nearly its entire life in the tree canopy building nightly leaf nests."
+      }
+    },
+    {
+      "class_id": "otter",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "otter",
+      "in_natureverse_catalog": true,
+      "common_name": "River Otter",
+      "scientific_name": "Lutra lutra",
+      "category": "Wild Animals",
+      "characteristics": "Sleek semi-aquatic mammal with dense waterproof fur, webbed feet, and whisker-lined snout.",
+      "habitat": "Rivers, lakes, coasts, and wetlands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (fish, crustaceans)",
+        "Lifespan": "8–12 years",
+        "Behavior": "Playful agile swimmer.",
+        "Conservation Status": "Near Threatened"
+      }
+    },
+    {
+      "class_id": "owl",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "owl",
+      "in_natureverse_catalog": true,
+      "common_name": "Owl",
+      "scientific_name": "Bubo bubo",
+      "category": "Birds",
+      "characteristics": "Nocturnal bird of prey with a rounded facial disc, large forward-facing eyes, and fringed silent-flight feathers.",
+      "habitat": "Forests, barns, deserts, and rocky woodlands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "10–20 years",
+        "Behavior": "Can rotate its head up to 270 degrees.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "ox",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Ox / Domestic Cattle",
+      "scientific_name": "Bos taurus",
+      "category": "Farm Animals",
+      "characteristics": "Broad-chested domesticated bovine draft animal with sturdy limbs and wide curving horns.",
+      "habitat": "Pastures, farmlands, and agricultural regions.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "15–20 years",
+        "Conservation Status": "Domesticated",
+        "Behavior": "Calm herd herbivore valued historically for plowing and rural transport."
+      }
+    },
+    {
+      "class_id": "oyster",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Oyster",
+      "scientific_name": "Crassostrea gigas",
+      "category": "Crustaceans & Mollusks",
+      "characteristics": "Bivalve marine mollusk protected by thick, rough, irregularly fluted hinged shells.",
+      "habitat": "Brackish estuaries, intertidal reefs, and coastal waters.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Filter feeder (plankton)",
+        "Lifespan": "10–20 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Forms dense coastal reefs that naturally filter seawater."
+      }
+    },
+    {
+      "class_id": "panda",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "panda",
+      "in_natureverse_catalog": true,
+      "common_name": "Giant Panda",
+      "scientific_name": "Ailuropoda melanoleuca",
+      "category": "Wild Animals",
+      "characteristics": "Distinctive bear with white fur, black eye patches, black ears, and black limbs.",
+      "habitat": "Cool misty bamboo forests of central China.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore (primarily bamboo)",
+        "Lifespan": "15–20 years in the wild",
+        "Behavior": "Spends up to 12 hours daily eating bamboo.",
+        "Conservation Status": "Vulnerable"
+      }
+    },
+    {
+      "class_id": "parrot",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "parrot",
+      "in_natureverse_catalog": true,
+      "common_name": "Parrot",
+      "scientific_name": "Psittacus erithacus",
+      "category": "Birds",
+      "characteristics": "Vibrant intelligent bird with a strong curved hooked bill and zygodactyl toes for gripping.",
+      "habitat": "Tropical rainforests and domestic aviaries.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore (seeds, nuts, fruits)",
+        "Lifespan": "40–60 years",
+        "Behavior": "Highly vocal mimic with strong problem-solving skills.",
+        "Conservation Status": "Endangered"
+      }
+    },
+    {
+      "class_id": "pelecaniformes",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Pelican (Pelecaniformes)",
+      "scientific_name": "Pelecanus onocrotalus",
+      "category": "Birds",
+      "characteristics": "Large waterbird featuring short legs, fully webbed feet, and a long hooked bill with an expandable throat pouch.",
+      "habitat": "Coastal lagoons, lakes, deltas, and estuaries.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (fish)",
+        "Lifespan": "15–30 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Cooperate in groups to herd fish into shallow water before scooping them up."
+      }
+    },
+    {
+      "class_id": "penguin",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "penguin",
+      "in_natureverse_catalog": true,
+      "common_name": "Emperor Penguin",
+      "scientific_name": "Aptenodytes forsteri",
+      "category": "Birds",
+      "characteristics": "Flightless black-and-white seabird with dense waterproof feathers and flipper-like wings.",
+      "habitat": "Antarctic coasts and cold southern ocean islands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (fish, krill, squid)",
+        "Lifespan": "15–20 years",
+        "Behavior": "Agile underwater diver that huddles for warmth.",
+        "Conservation Status": "Near Threatened"
+      }
+    },
+    {
+      "class_id": "pig",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "pig",
+      "in_natureverse_catalog": true,
+      "common_name": "Domestic Pig",
+      "scientific_name": "Sus scrofa domesticus",
+      "category": "Farm Animals",
+      "characteristics": "Stout mammal with a flat cartilaginous snout disc, small eyes, and sparse bristled skin.",
+      "habitat": "Farms worldwide (wild boars in forests).",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "10–15 years",
+        "Behavior": "Intelligent animal with an acute sense of smell.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "pigeon",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "pigeon",
+      "in_natureverse_catalog": true,
+      "common_name": "Rock Pigeon",
+      "scientific_name": "Columba livia",
+      "category": "Birds",
+      "characteristics": "Stout gray bird with iridescent purple-green neck feathers, dark wing bars, and smooth flight.",
+      "habitat": "Cliffs, cities, and farmlands worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore / Granivore",
+        "Lifespan": "5–15 years",
+        "Behavior": "Exceptional navigational homing ability.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "porcupine",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Porcupine",
+      "scientific_name": "Hystrix cristata",
+      "category": "Wild Animals",
+      "characteristics": "Stout herbivorous rodent armored across its back and sides with long sharp black-and-white defense quills.",
+      "habitat": "Forests, rocky hillsides, grasslands, and scrub.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "12–18 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Nocturnal forager that rattles hollow quills to deter predators."
+      }
+    },
+    {
+      "class_id": "possum",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Opossum / Possum",
+      "scientific_name": "Didelphis virginiana",
+      "category": "Wild Animals",
+      "characteristics": "Medium-sized nocturnal marsupial with pointed snout, bare prehensile tail, and grizzled gray fur.",
+      "habitat": "Deciduous woodlands, streamsides, and suburban gardens.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "2–4 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Skilled tree climber famous for feigning death when cornered."
+      }
+    },
+    {
+      "class_id": "raccoon",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "raccoon",
+      "in_natureverse_catalog": true,
+      "common_name": "Raccoon",
+      "scientific_name": "Procyon lotor",
+      "category": "Wild Animals",
+      "characteristics": "Medium-sized mammal famous for its black bandit eye mask, ringed bushy tail, and nimble front paws.",
+      "habitat": "Forests, wetlands, and urban neighborhoods of North America.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "2–5 years in wild",
+        "Behavior": "Curious nocturnal forager.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "rat",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Rat",
+      "scientific_name": "Rattus norvegicus",
+      "category": "Wild Animals",
+      "characteristics": "Intelligent medium-sized rodent with strong burrowing paws, keen whiskers, and a scaly tail.",
+      "habitat": "Grasslands, riverbanks, farmlands, and urban areas worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "2–3 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Social, highly adaptable swimmer and climber with strong memory."
+      }
+    },
+    {
+      "class_id": "reindeer",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Reindeer (Caribou)",
+      "scientific_name": "Rangifer tarandus",
+      "category": "Wild Animals",
+      "characteristics": "Arctic and subarctic deer adapted for snow with wide hooves, insulating coat, and branching antlers in both sexes.",
+      "habitat": "Arctic tundra, boreal forests, and northern mountains.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore (lichens/sedges)",
+        "Lifespan": "12–15 years",
+        "Conservation Status": "Vulnerable",
+        "Behavior": "Undertakes some of the longest terrestrial seasonal migrations on Earth."
+      }
+    },
+    {
+      "class_id": "rhinoceros",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "rhinoceros",
+      "in_natureverse_catalog": true,
+      "common_name": "Rhinoceros",
+      "scientific_name": "Ceratotherium simum",
+      "category": "Wild Animals",
+      "characteristics": "Massive thick-skinned herbivore bearing one or two prominent keratin horns on its snout.",
+      "habitat": "African savannas and Asian grasslands.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "35–50 years",
+        "Behavior": "Mostly solitary or small family groups with keen smell.",
+        "Conservation Status": "Near Threatened"
+      }
+    },
+    {
+      "class_id": "sandpiper",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Sandpiper",
+      "scientific_name": "Calidris / Scolopacidae",
+      "category": "Birds",
+      "characteristics": "Slender coastal shorebird with long probing bill and nimble legs suited for scanning wet sand and mudflats.",
+      "habitat": "Beaches, estuaries, mudflats, and marsh edges.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (invertebrates)",
+        "Lifespan": "5–12 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Probes wet tidal sediments rapidly between waves."
+      }
+    },
+    {
+      "class_id": "seahorse",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "seahorse",
+      "in_natureverse_catalog": true,
+      "common_name": "Seahorse",
+      "scientific_name": "Hippocampus kuda",
+      "category": "Aquatic Animals",
+      "characteristics": "Tiny upright-swimming marine fish with horse-shaped head, tubular snout, bony rings, and prehensile tail.",
+      "habitat": "Seagrass beds, mangroves, and coral reefs.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (tiny crustaceans)",
+        "Lifespan": "1–5 years",
+        "Behavior": "Males carry fertilized eggs in a brood pouch.",
+        "Conservation Status": "Vulnerable"
+      }
+    },
+    {
+      "class_id": "seal",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "seal",
+      "in_natureverse_catalog": true,
+      "common_name": "Harbor Seal / Sea Lion",
+      "scientific_name": "Phoca vitulina",
+      "category": "Aquatic Animals",
+      "characteristics": "Whiskered marine mammal with streamlined blubbery body and agile swimming flippers.",
+      "habitat": "Temperate and polar coastal waters and rocky haul-outs.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (fish, squid)",
+        "Lifespan": "20–30 years",
+        "Behavior": "Basks on rocky shores and dives skillfully.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "shark",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "shark",
+      "in_natureverse_catalog": true,
+      "common_name": "Great White Shark",
+      "scientific_name": "Carcharodon carcharias",
+      "category": "Aquatic Animals",
+      "characteristics": "Cartilaginous predatory fish with torpedo body, crescent tail, gill slits, and triangular serrated teeth.",
+      "habitat": "Coastal and open oceans worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "30–70 years",
+        "Behavior": "Detects bioelectric fields of prey via ampullae of Lorenzini.",
+        "Conservation Status": "Vulnerable"
+      }
+    },
+    {
+      "class_id": "sheep",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "sheep",
+      "in_natureverse_catalog": true,
+      "common_name": "Sheep",
+      "scientific_name": "Ovis aries",
+      "category": "Farm Animals",
+      "characteristics": "Thick-fleeced domesticated ruminant typically with creamy white or dark curly wool.",
+      "habitat": "Pastures, uplands, and farms worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "10–12 years",
+        "Behavior": "Strong flocking instinct.",
+        "Conservation Status": "Domesticated"
+      }
+    },
+    {
+      "class_id": "snake",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "snake",
+      "in_natureverse_catalog": true,
+      "common_name": "Python / Snake",
+      "scientific_name": "Python bivittatus",
+      "category": "Reptiles",
+      "characteristics": "Elongated limbless reptile covered in smooth or keeled overlapping scales with forked tongue for scent sensing.",
+      "habitat": "Forests, grasslands, deserts, and wetlands worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "15–25 years",
+        "Behavior": "Detects prey via scent and heat pits (in boas/pythons/vipers).",
+        "Conservation Status": "Species-dependent"
+      }
+    },
+    {
+      "class_id": "sparrow",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "sparrow",
+      "in_natureverse_catalog": true,
+      "common_name": "House Sparrow",
+      "scientific_name": "Passer domesticus",
+      "category": "Birds",
+      "characteristics": "Small plump brown-and-gray songbird with a short conical seed-cracking bill.",
+      "habitat": "Cities, gardens, farms, and parks worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore (seeds, insects)",
+        "Lifespan": "3–5 years",
+        "Behavior": "Chirping social bird nesting near human dwellings.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "squid",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Squid",
+      "scientific_name": "Loligo vulgaris",
+      "category": "Aquatic Animals",
+      "characteristics": "Fast-swimming cephalopod mollusk with an elongated streamlined mantle, eight arms, and two long feeding tentacles.",
+      "habitat": "Open oceans and coastal continental shelf waters.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "1–2 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Uses jet propulsion and color-changing chromatophores for hunting and camouflage."
+      }
+    },
+    {
+      "class_id": "squirrel",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "squirrel",
+      "in_natureverse_catalog": true,
+      "common_name": "Squirrel",
+      "scientific_name": "Sciurus carolinensis",
+      "category": "Wild Animals",
+      "characteristics": "Agile small rodent with a long bushy tail, sharp claws, and cheek pouches or nut-burying habits.",
+      "habitat": "Woodlands, parks, and urban trees.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore (nuts, seeds, fruits)",
+        "Lifespan": "6–12 years",
+        "Behavior": "Acrobatic tree climber that caches food for winter.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "starfish",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "starfish",
+      "in_natureverse_catalog": true,
+      "common_name": "Starfish (Sea Star)",
+      "scientific_name": "Asterias rubens",
+      "category": "Aquatic Animals",
+      "characteristics": "Spiny-skinned marine echinoderm typically featuring five radiating arms with underside tube feet.",
+      "habitat": "Rocky shores, tide pools, and seafloors.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (mussels, clams)",
+        "Lifespan": "5–10 years",
+        "Behavior": "Can regenerate lost arms.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "swan",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "swan",
+      "in_natureverse_catalog": true,
+      "common_name": "Mute Swan",
+      "scientific_name": "Cygnus olor",
+      "category": "Birds",
+      "characteristics": "Graceful large white waterfowl with a long arched neck and orange bill.",
+      "habitat": "Lakes, slow rivers, and park ponds.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore (aquatic plants)",
+        "Lifespan": "15–25 years",
+        "Behavior": "Forms strong pair bonds and defends nesting territories.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "tiger",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "tiger",
+      "in_natureverse_catalog": true,
+      "common_name": "Tiger",
+      "scientific_name": "Panthera tigris",
+      "category": "Wild Animals",
+      "characteristics": "Largest wild cat species with a bright orange coat patterned with bold dark vertical stripes.",
+      "habitat": "Forests, mangroves, and grasslands of Asia.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "10–15 years in the wild",
+        "Behavior": "Solitary apex ambush predator.",
+        "Conservation Status": "Endangered"
+      }
+    },
+    {
+      "class_id": "turkey",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "turkey",
+      "in_natureverse_catalog": true,
+      "common_name": "Turkey",
+      "scientific_name": "Meleagris gallopavo",
+      "category": "Farm Animals",
+      "characteristics": "Large ground bird with bare reddish-blue head skin, snood, and fan-shaped iridescent tail feathers.",
+      "habitat": "Woodlands and farms.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Omnivore",
+        "Lifespan": "3–10 years",
+        "Behavior": "Males strut and fan tail feathers during display.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "turtle",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "sea_turtle",
+      "in_natureverse_catalog": true,
+      "common_name": "Green Sea Turtle",
+      "scientific_name": "Chelonia mydas",
+      "category": "Reptiles",
+      "characteristics": "Marine reptile with streamlined teardrop shell and paddle-shaped front flippers.",
+      "habitat": "Tropical and subtropical oceans worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore (seagrass, algae)",
+        "Lifespan": "60–80 years",
+        "Behavior": "Migrates hundreds of kilometers between feeding grounds and nesting beaches.",
+        "Conservation Status": "Endangered"
+      }
+    },
+    {
+      "class_id": "whale",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "whale",
+      "in_natureverse_catalog": true,
+      "common_name": "Humpback / Blue Whale",
+      "scientific_name": "Megaptera novaeangliae",
+      "category": "Aquatic Animals",
+      "characteristics": "Colossal ocean mammal with streamlined body, broad tail flukes, and baleen plates or teeth.",
+      "habitat": "Open oceans worldwide.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore (krill, small schooling fish)",
+        "Lifespan": "50–90 years",
+        "Behavior": "Undertakes vast seasonal ocean migrations.",
+        "Conservation Status": "Endangered"
+      }
+    },
+    {
+      "class_id": "wolf",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "wolf",
+      "in_natureverse_catalog": true,
+      "common_name": "Gray Wolf",
+      "scientific_name": "Canis lupus",
+      "category": "Wild Animals",
+      "characteristics": "Wild canine with thick gray-brown coat, bushy tail, pointed ears, and piercing amber or pale eyes.",
+      "habitat": "Forests, tundra, prairies, and mountains across the Northern Hemisphere.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Carnivore",
+        "Lifespan": "6–8 years in the wild",
+        "Behavior": "Lives and hunts cooperatively in structured packs.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "wombat",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": null,
+      "in_natureverse_catalog": false,
+      "common_name": "Wombat",
+      "scientific_name": "Vombatus ursinus",
+      "category": "Wild Animals",
+      "characteristics": "Sturdy short-legged Australian marsupial with a broad head, strong digging claws, and backward-facing pouch.",
+      "habitat": "Eucalyptus forests, coastal scrub, and mountainous heathland.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "15–20 years",
+        "Conservation Status": "Least Concern",
+        "Behavior": "Digs extensive burrow networks and produces distinctive cube-shaped droppings."
+      }
+    },
+    {
+      "class_id": "woodpecker",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "woodpecker",
+      "in_natureverse_catalog": true,
+      "common_name": "Woodpecker",
+      "scientific_name": "Picoides major",
+      "category": "Birds",
+      "characteristics": "Tree-clinging bird with a chisel-shaped beak, stiff tail props, and patterned black, white, and red plumage.",
+      "habitat": "Woodlands and mature tree parks.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Insects, grubs, nuts, sap",
+        "Lifespan": "4–11 years",
+        "Behavior": "Drums rapidly on tree trunks to forage and communicate.",
+        "Conservation Status": "Least Concern"
+      }
+    },
+    {
+      "class_id": "zebra",
+      "source_dataset": "iamsouravbanerjee/animal-image-dataset-90-different-animals",
+      "natureverse_key": "zebra",
+      "in_natureverse_catalog": true,
+      "common_name": "Plains Zebra",
+      "scientific_name": "Equus quagga",
+      "category": "Wild Animals",
+      "characteristics": "Wild equine marked by distinctive black-and-white stripes unique to each individual.",
+      "habitat": "Grasslands and savannas of eastern and southern Africa.",
+      "details": {
+        "Kingdom": "Animalia",
+        "Diet": "Herbivore",
+        "Lifespan": "20–25 years",
+        "Behavior": "Migrates and grazes in protective herds.",
+        "Conservation Status": "Near Threatened"
+      }
+    }
+  ]
+}

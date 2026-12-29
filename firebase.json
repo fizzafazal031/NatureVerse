@@ -1,0 +1,24 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "natureverse-131fa",
+          "appId": "1:1066228796327:android:861f61f6909f6b35194482",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "natureverse-131fa",
+          "configurations": {
+            "android": "1:1066228796327:android:861f61f6909f6b35194482"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

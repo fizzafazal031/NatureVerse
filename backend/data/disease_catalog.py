@@ -1,0 +1,472 @@
+"""Plant disease pathology knowledge base mapped to pretrained model output classes."""
+
+from typing import Any, Dict
+
+
+def _entry(
+    plant_name: str,
+    scientific_name: str,
+    disease_name: str,
+    is_healthy: bool,
+    symptoms: str,
+    causes: str,
+    treatment: str,
+    prevention: str,
+) -> Dict[str, Any]:
+    return {
+        "plant_name": plant_name,
+        "scientific_name": scientific_name,
+        "disease_name": disease_name,
+        "is_healthy": is_healthy,
+        "symptoms": symptoms,
+        "causes": causes,
+        "treatment": treatment,
+        "prevention": prevention,
+    }
+
+
+DISEASE_CATALOG: Dict[str, Dict[str, Any]] = {
+    "apple___apple_scab": _entry(
+        "Apple", "Malus domestica", "Apple Scab", False,
+        "Olive-green to dark brown velvety spots on leaves and fruit, sometimes causing leaf curling, yellowing, and premature leaf drop.",
+        "Caused by the fungus Venturia inaequalis, which overwinters in fallen leaves and spreads via rain splash in cool, wet spring weather.",
+        "Remove and destroy fallen infected leaves; apply recommended sulfur, copper, or targeted garden fungicides early in the season.",
+        "Plant scab-resistant apple cultivars, prune trees for good air circulation, and clear fallen leaf litter each autumn.",
+    ),
+    "apple___black_rot": _entry(
+        "Apple", "Malus domestica", "Apple Black Rot", False,
+        "Purple-edged brown leaf spots ('frogeye' pattern), dark sunken fruit rot with concentric rings, and bark cankers.",
+        "Caused by the fungus Botryosphaeria obtusa, entering through wounds, dead twigs, or mummified fruit.",
+        "Prune out dead branches and cankers; remove mummified fruits and apply approved orchard fungicides.",
+        "Maintain tree vigor, sanitize pruning tools, and remove dead wood and fallen fruit promptly.",
+    ),
+    "apple___cedar_apple_rust": _entry(
+        "Apple", "Malus domestica", "Cedar Apple Rust", False,
+        "Bright yellow-orange spots on upper leaf surfaces that develop tiny dark dots and spore tubes underneath.",
+        "Caused by the heteroecious fungus Gymnosporangium juniperi-virginianae, requiring both apple/crabapple and eastern red cedar/juniper hosts.",
+        "Apply protective fungicides at pink-bud through petal-fall stages and remove galls from nearby cedar trees.",
+        "Grow rust-resistant apple varieties and avoid planting apples near susceptible juniper or cedar trees.",
+    ),
+    "apple___healthy": _entry(
+        "Apple", "Malus domestica", "Healthy Leaf", True,
+        "Uniform rich green leaf blade with intact margins and no spots, mold, lesions, or discoloration.",
+        "No disease detected; foliage shows normal chlorophyll development and healthy growth.",
+        "No treatment required. Continue regular watering, balanced fertilization, and seasonal monitoring.",
+        "Keep orchard floor clean, prune for airflow, and inspect leaves periodically during wet weather.",
+    ),
+    "blueberry___healthy": _entry(
+        "Blueberry", "Vaccinium corymbosum", "Healthy Leaf", True,
+        "Clean, glossy green oval leaves free of scorch, rust pustules, necrotic lesions, or viral mottling.",
+        "No pathogen or stress damage detected on the leaf sample.",
+        "No treatment required. Maintain acidic soil (pH 4.5–5.5) and consistent mulching.",
+        "Water at root level, mulch with pine bark, and ensure good drainage.",
+    ),
+    "cherry___powdery_mildew": _entry(
+        "Cherry", "Prunus avium", "Cherry Powdery Mildew", False,
+        "White to grayish powdery fungal coating on young leaves and shoot tips, accompanied by leaf curling or stunted growth.",
+        "Caused by the fungus Podosphaera clandestina, thriving in warm days, cool humid nights, and shaded dense canopies.",
+        "Apply wettable sulfur, potassium bicarbonate, or horticultural neem oil; prune heavily infected shoots.",
+        "Prune trees to open the canopy for sunlight and airflow, and avoid excessive nitrogen fertilization.",
+    ),
+    "cherry___healthy": _entry(
+        "Cherry", "Prunus avium", "Healthy Leaf", True,
+        "Serrated green cherry leaves showing even coloration without powdery patches, shot-holes, or spots.",
+        "No fungal, bacterial, or viral disease signs observed.",
+        "No treatment needed. Continue standard watering and balanced orchard nutrition.",
+        "Prune annually during dormancy and clear fallen debris.",
+    ),
+    "corn___cercospora_leaf_spot": _entry(
+        "Corn (Maize)", "Zea mays", "Gray Leaf Spot (Cercospora Leaf Spot)", False,
+        "Rectangular tan-to-gray lesions bounded by parallel leaf veins that later merge into large blighted areas.",
+        "Caused by the fungus Cercospora zeae-maydis, surviving in crop residue and spreading during warm, humid, cloudy conditions.",
+        "Apply labeled strobilurin or triazole fungicides at early lesion onset in high-risk fields.",
+        "Rotate crops with non-host species (e.g., soybeans), till or manage infected residue, and choose resistant hybrids.",
+    ),
+    "corn___common_rust": _entry(
+        "Corn (Maize)", "Zea mays", "Corn Common Rust", False,
+        "Small, elongated cinnamon-brown raised pustules scattered on both upper and lower leaf surfaces.",
+        "Caused by the fungus Puccinia sorghi, spread by windborne spores from warmer regions during cool-to-moderate moist weather.",
+        "Usually manageable in field corn; apply an approved fungicide on sweet corn or seed crops if pustules spread early.",
+        "Plant rust-resistant corn hybrids and plant early to escape peak summer spore loads.",
+    ),
+    "corn___northern_leaf_blight": _entry(
+        "Corn (Maize)", "Zea mays", "Northern Corn Leaf Blight", False,
+        "Long, cigar-shaped grayish-green to tan lesions (2.5–15 cm) running parallel to leaf edges.",
+        "Caused by the fungus Exserohilum turcicum, overwintering in corn debris and favored by heavy dew and moderate temperatures.",
+        "Use foliar fungicides before tasseling if disease reaches upper leaves on susceptible varieties.",
+        "Use resistant hybrids, practice 1–2 year crop rotation, and reduce surface corn residue.",
+    ),
+    "corn___healthy": _entry(
+        "Corn (Maize)", "Zea mays", "Healthy Leaf", True,
+        "Broad vibrant green leaf blades with smooth parallel veins and no rust pustules or necrotic streaks.",
+        "No disease detected; foliage appears healthy.",
+        "No treatment needed. Maintain balanced nitrogen nutrition and adequate moisture during silking.",
+        "Practice crop rotation and monitor lower leaves periodically.",
+    ),
+    "grape___black_rot": _entry(
+        "Grapevine", "Vitis vinifera", "Grape Black Rot", False,
+        "Reddish-brown circular leaf spots containing tiny black fungal fruiting bodies (pycnidia) near the margins.",
+        "Caused by the fungus Guignardia bidwellii, spread by warm spring and summer rain splash from mummified berries.",
+        "Remove infected leaves and mummified grapes; apply protective fungicides from bud break through veraison.",
+        "Trellis and prune vines for rapid leaf drying, clear overwintering mummies, and control weeds.",
+    ),
+    "grape___esca": _entry(
+        "Grapevine", "Vitis vinifera", "Esca (Black Measles)", False,
+        "Characteristic 'tiger-stripe' interveinal yellowing or reddening on leaves, progressing to dry necrotic bands.",
+        "A vascular fungal trunk disease complex (Phaeomoniella, Phaeoacremonium, Fomitiporia) infecting pruning wounds.",
+        "Remove severely affected cordons or vines; no single foliar spray cures established trunk infection.",
+        "Prune during dry weather, disinfect pruning tools, and seal large pruning cuts.",
+    ),
+    "grape___leaf_blight": _entry(
+        "Grapevine", "Vitis vinifera", "Grape Leaf Blight (Isariopsis Leaf Spot)", False,
+        "Irregular dark brown to reddish-black blotches on older leaves, often surrounded by yellow halos.",
+        "Caused by the fungus Pseudocercospora vitis, favored by warm, humid late-season canopy conditions.",
+        "Remove heavily spotted lower leaves and apply copper-based or approved vineyard fungicides.",
+        "Improve canopy ventilation through shoot thinning and avoid overhead irrigation.",
+    ),
+    "grape___healthy": _entry(
+        "Grapevine", "Vitis vinifera", "Healthy Leaf", True,
+        "Crisp green lobed grape leaves free of necrotic blotches, stripes, or fungal spotting.",
+        "No foliar disease detected.",
+        "No treatment required. Continue normal vineyard irrigation and canopy management.",
+        "Prune seasonally for airflow and inspect vines after rain.",
+    ),
+    "orange___haunglongbing": _entry(
+        "Orange (Citrus)", "Citrus sinensis", "Huanglongbing (Citrus Greening)", False,
+        "Asymmetrical blotchy yellow mottling across leaf halves, yellowed shoots, and lopsided bitter fruit.",
+        "Caused by the phloem-limited bacterium Candidatus Liberibacter asiaticus, transmitted by the Asian citrus psyllid.",
+        "There is currently no chemical cure; manage psyllid vectors immediately and consult local agricultural extension for tree removal guidelines.",
+        "Use certified disease-free nursery stock, control citrus psyllids rigorously, and monitor regularly.",
+    ),
+    "peach___bacterial_spot": _entry(
+        "Peach", "Prunus persica", "Peach Bacterial Spot", False,
+        "Small water-soaked angular spots turning purple-brown whose centers drop out, giving a 'shot-hole' appearance.",
+        "Caused by the bacterium Xanthomonas arboricola pv. pruni, spread by wind-driven rain and sand abrasion.",
+        "Apply recommended copper or oxytetracycline sprays according to orchard schedules; avoid excessive nitrogen.",
+        "Plant resistant peach cultivars, establish windbreaks, and prune for rapid drying.",
+    ),
+    "peach___healthy": _entry(
+        "Peach", "Prunus persica", "Healthy Leaf", True,
+        "Long lance-shaped bright green leaves with clean margins and no shot-holes or lesions.",
+        "No bacterial or fungal symptoms present.",
+        "No treatment needed. Continue balanced fertilization and routine dormant pruning.",
+        "Ensure good air circulation and avoid overhead watering.",
+    ),
+    "pepper_bell___bacterial_spot": _entry(
+        "Bell Pepper", "Capsicum annuum", "Pepper Bacterial Spot", False,
+        "Small water-soaked leaf spots that turn dark brown to black with yellow halos, leading to defoliation.",
+        "Caused by Xanthomonas bacteria, carried on contaminated seed/transplants and spread by splashing water.",
+        "Remove severely infected leaves; apply fixed copper sprays (often combined with mancozeb in commercial care) to slow spread.",
+        "Use disease-free seeds, avoid working in wet foliage, water at soil level, and rotate crops.",
+    ),
+    "pepper_bell___healthy": _entry(
+        "Bell Pepper", "Capsicum annuum", "Healthy Leaf", True,
+        "Smooth, glossy dark-green oval leaves free of dark spots, lesions, or curling.",
+        "No disease detected.",
+        "No treatment required. Maintain steady soil moisture and sunlight.",
+        "Space plants properly and water at the base.",
+    ),
+    "potato___early_blight": _entry(
+        "Potato", "Solanum tuberosum", "Potato Early Blight", False,
+        "Dark brown circular lesions showing concentric 'target-board' rings on older lower leaves, with surrounding yellowing.",
+        "Caused by the fungus Alternaria solani, favored by warm humid weather and nutrient-stressed plants.",
+        "Remove infected lower foliage; apply copper, chlorothalonil, or bio-fungicides following label directions.",
+        "Rotate out of nightshades for 2–3 years, mulch to stop soil splash, and maintain balanced nutrition.",
+    ),
+    "potato___late_blight": _entry(
+        "Potato", "Solanum tuberosum", "Potato Late Blight", False,
+        "Large irregular dark water-soaked blotches on leaves and stems, with white downy mold on leaf undersides in humid air.",
+        "Caused by the oomycete Phytophthora infestans, spreading rapidly in cool, wet, foggy conditions.",
+        "Remove and bag infected foliage immediately (do not compost); apply targeted oomycete fungicides promptly.",
+        "Use certified disease-free seed tubers, hill soil well, avoid overhead watering, and monitor during cool wet spells.",
+    ),
+    "potato___healthy": _entry(
+        "Potato", "Solanum tuberosum", "Healthy Leaf", True,
+        "Healthy green compound leaflets with firm texture and no target spots or water-soaked blight.",
+        "No disease detected.",
+        "No treatment required. Keep soil evenly moist and hilled around tubers.",
+        "Use certified seed potatoes and rotate crops annually.",
+    ),
+    "raspberry___healthy": _entry(
+        "Raspberry", "Rubus idaeus", "Healthy Leaf", True,
+        "Deeply veined serrated green leaflets with clean surfaces free of rust, mildew, or mosaic.",
+        "No disease detected.",
+        "No treatment required. Continue regular watering and post-harvest cane pruning.",
+        "Maintain good row airflow and weed control.",
+    ),
+    "soybean___healthy": _entry(
+        "Soybean", "Glycine max", "Healthy Leaf", True,
+        "Trifoliate medium-green leaves free of rust pustules, bacterial blight, or chlorotic lesions.",
+        "No disease detected.",
+        "No treatment required.",
+        "Rotate crops and monitor fields during humid pod-fill stages.",
+    ),
+    "squash___powdery_mildew": _entry(
+        "Squash", "Cucurbita pepo", "Squash Powdery Mildew", False,
+        "Talcum-like white powdery spots spreading across upper and lower leaf surfaces, eventually yellowing and drying leaves.",
+        "Caused by the fungi Podosphaera xanthii or Erysiphe cichoracearum, thriving in warm humid microclimates.",
+        "Treat with neem oil, sulfur, potassium bicarbonate, or recommended fungicides; prune heavily coated leaves.",
+        "Plant mildew-resistant squash varieties, space vines widely for airflow, and water at the soil line.",
+    ),
+    "strawberry___leaf_scorch": _entry(
+        "Strawberry", "Fragaria x ananassa", "Strawberry Leaf Scorch", False,
+        "Irregular dark purple-to-brown blotches that coalesce until leaf edges look dry and 'scorched'.",
+        "Caused by the fungus Diplocarpon earlianum, overwintering in old leaves and spreading in wet spring weather.",
+        "Remove affected older leaves, thin crowded beds, and apply copper or labeled strawberry fungicides if severe.",
+        "Use clean runner transplants, mulch with straw, and use drip irrigation instead of overhead sprinklers.",
+    ),
+    "strawberry___healthy": _entry(
+        "Strawberry", "Fragaria x ananassa", "Healthy Leaf", True,
+        "Bright green trifoliate leaves with crisp toothed margins and no purple blotches or scorch.",
+        "No disease detected.",
+        "No treatment needed. Keep soil evenly moist and mulched with clean straw.",
+        "Renovate beds after harvest and water at root level.",
+    ),
+    "tomato___bacterial_spot": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Bacterial Spot", False,
+        "Small dark brown-to-black greasy spots on leaves (sometimes with yellow halos) and scabby raised spots on fruit.",
+        "Caused by Xanthomonas species, spread rapidly by rain splash, overhead watering, and handling wet plants.",
+        "Prune off lower infected leaves and apply copper-based bactericide sprays early to limit spread.",
+        "Use pathogen-free seed, mulch soil, stake plants for airflow, and avoid touching wet foliage.",
+    ),
+    "tomato___early_blight": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Early Blight", False,
+        "Dark brown spots with concentric bullseye rings starting on older lower leaves, surrounded by yellowing tissue.",
+        "Caused by the fungus Alternaria solani, overwintering in plant debris and spreading via splashing water.",
+        "Remove infected lower leaves cleanly; apply copper, Bacillus subtilis, or labeled garden fungicides.",
+        "Stake and mulch tomatoes, water at the base, and rotate out of tomato/potato beds for 2–3 years.",
+    ),
+    "tomato___late_blight": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Late Blight", False,
+        "Dark greenish-black water-soaked patches expanding rapidly on leaves and stems, often with white mold underneath.",
+        "Caused by Phytophthora infestans, thriving in cool, wet, humid conditions.",
+        "Remove and dispose of severely infected plants immediately; apply preventive copper or oomycete fungicides to healthy neighbors.",
+        "Plant resistant varieties, ensure wide spacing, and water only at soil level in the morning.",
+    ),
+    "tomato___leaf_mold": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Leaf Mold", False,
+        "Pale greenish-yellow spots on upper leaf surfaces paired with olive-green to velvety purple-brown mold underneath.",
+        "Caused by the fungus Passalora fulva (Fulvia fulva), common in humid greenhouses and poorly ventilated canopies.",
+        "Improve ventilation, remove lower infected leaves, and apply approved fungicides if caught early.",
+        "Reduce greenhouse humidity below 85%, space plants well, and choose leaf-mold resistant cultivars.",
+    ),
+    "tomato___septoria_leaf_spot": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Septoria Leaf Spot", False,
+        "Numerous small circular spots with dark brown borders and tan-gray centers dotted with tiny black specks.",
+        "Caused by the fungus Septoria lycopersici, splashing upward from soil debris onto lower leaves during rain.",
+        "Prune away spotted lower leaves, sanitize tools, and apply copper or chlorothalonil-based sprays.",
+        "Mulch heavily beneath plants, stake stems upright, and remove all plant debris at season's end.",
+    ),
+    "tomato___spider_mites": _entry(
+        "Tomato", "Solanum lycopersicum", "Two-Spotted Spider Mite Infestation", False,
+        "Fine yellow stippling/speckling across leaves, bronzing, and delicate silky webbing on leaf undersides.",
+        "Caused by tiny sap-sucking arachnid pests (Tetranychus urticae), multiplying rapidly in hot, dry, dusty conditions.",
+        "Spray leaf undersides forcefully with water, then apply insecticidal soap, horticultural oil, or neem oil.",
+        "Keep plants well-watered, avoid dust stress, and encourage natural predators like predatory mites and ladybugs.",
+    ),
+    "tomato___target_spot": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Target Spot", False,
+        "Small water-soaked spots enlarging into brown lesions with concentric rings and yellow halos.",
+        "Caused by the fungus Corynespora cassiicola, favored by warm temperatures and prolonged leaf wetness.",
+        "Remove lower affected foliage and apply appropriate broad-spectrum garden fungicides.",
+        "Improve air circulation, stake plants, and avoid overhead irrigation.",
+    ),
+    "tomato___tomato_yellow_leaf_curl_virus": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Yellow Leaf Curl Virus (TYLCV)", False,
+        "Severe upward curling and cupping of young leaves, bright yellow margins, and stunted bushy growth.",
+        "Caused by a Begomovirus transmitted primarily by silverleaf whiteflies (Bemisia tabaci).",
+        "No chemical cure exists for infected plants; remove and bag infected plants to prevent whitefly transmission to healthy crops.",
+        "Control whiteflies with yellow sticky traps, neem/insecticidal soap, reflective mulches, and plant TYLCV-resistant varieties.",
+    ),
+    "tomato___tomato_mosaic_virus": _entry(
+        "Tomato", "Solanum lycopersicum", "Tomato Mosaic Virus (ToMV)", False,
+        "Light-and-dark green mottled 'mosaic' patterns on leaves, fern-like distortion, and uneven ripening.",
+        "Caused by Tomato mosaic virus, easily spread mechanically via hands, pruning tools, and contaminated seed.",
+        "Remove infected plants carefully without brushing healthy ones; wash hands with soap and disinfect tools.",
+        "Use certified virus-free seed, plant TMV/ToMV-resistant hybrids, and sanitize tools frequently.",
+    ),
+    "tomato___healthy": _entry(
+        "Tomato", "Solanum lycopersicum", "Healthy Leaf", True,
+        "Rich green compound tomato leaves with normal structure and no spots, curling, stippling, or mold.",
+        "No disease or pest damage detected.",
+        "No treatment needed. Continue consistent soil-level watering and support staking.",
+        "Mulch soil base, prune suckers for airflow, and inspect lower leaves weekly.",
+    ),
+
+    # Additional Crop Disease ViT classes (Wheat & Rice)
+    "wheat___brown_rust": _entry(
+        "Wheat", "Triticum aestivum", "Wheat Brown Rust (Leaf Rust)", False,
+        "Small round-to-oval orange-brown pustules scattered irregularly across upper leaf surfaces.",
+        "Caused by the fungus Puccinia triticina, carried by wind currents and favored by moderate temperatures and dew.",
+        "Apply recommended triazole or strobilurin foliar fungicides if infection threatens the flag leaf.",
+        "Cultivate rust-resistant wheat varieties and eliminate volunteer wheat plants.",
+    ),
+    "wheat___yellow_rust": _entry(
+        "Wheat", "Triticum aestivum", "Wheat Yellow Rust (Stripe Rust)", False,
+        "Bright yellow-orange pustules arranged in narrow linear stripes parallel to leaf veins.",
+        "Caused by the fungus Puccinia striiformis, thriving in cool, moist spring weather.",
+        "Apply systemic foliar fungicide promptly at early stripe emergence to protect grain yield.",
+        "Plant regionally adapted stripe-rust resistant cultivars and monitor early in cool wet springs.",
+    ),
+    "wheat___healthy": _entry(
+        "Wheat", "Triticum aestivum", "Healthy Leaf", True,
+        "Clean green wheat blades free of orange or yellow rust pustules or necrotic streaks.",
+        "No disease detected.",
+        "No treatment needed.",
+        "Monitor flag leaves during heading and maintain balanced crop nutrition.",
+    ),
+    "rice___blast": _entry(
+        "Rice", "Oryza sativa", "Rice Blast", False,
+        "Diamond- or spindle-shaped lesions with gray-white centers and dark brown margins on leaves.",
+        "Caused by the fungus Magnaporthe oryzae, favored by high humidity, prolonged dew, and excess nitrogen.",
+        "Apply labeled rice blast fungicides (e.g., tricyclazole or azoxystrobin) if lesions appear early; avoid excess nitrogen.",
+        "Use blast-resistant varieties, balance nitrogen fertilization, and maintain proper water levels.",
+    ),
+    "rice___brown_spot": _entry(
+        "Rice", "Oryza sativa", "Rice Brown Spot", False,
+        "Numerous oval dark brown spots with yellow halos scattered over rice leaves.",
+        "Caused by the fungus Bipolaris oryzae, often linked to potassium/nutrient-deficient or drought-stressed soils.",
+        "Correct soil nutrient deficiencies (especially potassium/nitrogen balance) and apply approved fungicides if severe.",
+        "Use healthy treated seed, improve soil fertility, and maintain steady water management.",
+    ),
+    "rice___hispa": _entry(
+        "Rice", "Oryza sativa", "Rice Hispa Pest Damage", False,
+        "White parallel translucent streaks along leaves caused by adult beetles scraping green tissue, plus blister-like larval mines.",
+        "Caused by the rice hispa beetle (Dicladispa armigera), thriving in heavily fertilized dense paddies.",
+        "Clip severely mined leaf tips early and apply recommended targeted pest control if economic thresholds are exceeded.",
+        "Avoid excess nitrogen, clear grassy paddy bunds, and avoid close spacing.",
+    ),
+    "rice___healthy": _entry(
+        "Rice", "Oryza sativa", "Healthy Leaf", True,
+        "Vibrant green rice leaves free of spindle lesions, brown spots, or scraped white streaks.",
+        "No disease or pest injury detected.",
+        "No treatment required.",
+        "Maintain balanced fertilization and regular paddy monitoring.",
+    ),
+}
+
+
+# Explicit label mapping from linkanjarad/mobilenet_v2_1.0_224-plant-disease-identification
+# and rodynaemad/plant-disease-dinov2-small and wambugu71/crop_leaf_diseases_vit -> canonical key
+LABEL_ALIASES: Dict[str, str] = {
+    # linkanjarad human-readable labels
+    "apple scab": "apple___apple_scab",
+    "apple with black rot": "apple___black_rot",
+    "cedar apple rust": "apple___cedar_apple_rust",
+    "healthy apple": "apple___healthy",
+    "healthy blueberry plant": "blueberry___healthy",
+    "cherry with powdery mildew": "cherry___powdery_mildew",
+    "healthy cherry plant": "cherry___healthy",
+    "corn (maize) with cercospora and gray leaf spot": "corn___cercospora_leaf_spot",
+    "corn (maize) with common rust": "corn___common_rust",
+    "corn (maize) with northern leaf blight": "corn___northern_leaf_blight",
+    "healthy corn (maize) plant": "corn___healthy",
+    "grape with black rot": "grape___black_rot",
+    "grape with esca (black measles)": "grape___esca",
+    "grape with leaf blight (isariopsis leaf spot)": "grape___leaf_blight",
+    "healthy grape plant": "grape___healthy",
+    "orange with haunglongbing (citrus greening)": "orange___haunglongbing",
+    "peach with bacterial spot": "peach___bacterial_spot",
+    "healthy peach plant": "peach___healthy",
+    "bell pepper with bacterial spot": "pepper_bell___bacterial_spot",
+    "healthy bell pepper plant": "pepper_bell___healthy",
+    "potato with early blight": "potato___early_blight",
+    "potato with late blight": "potato___late_blight",
+    "healthy potato plant": "potato___healthy",
+    "healthy raspberry plant": "raspberry___healthy",
+    "healthy soybean plant": "soybean___healthy",
+    "squash with powdery mildew": "squash___powdery_mildew",
+    "strawberry with leaf scorch": "strawberry___leaf_scorch",
+    "healthy strawberry plant": "strawberry___healthy",
+    "tomato with bacterial spot": "tomato___bacterial_spot",
+    "tomato with early blight": "tomato___early_blight",
+    "tomato with late blight": "tomato___late_blight",
+    "tomato with leaf mold": "tomato___leaf_mold",
+    "tomato with septoria leaf spot": "tomato___septoria_leaf_spot",
+    "tomato with spider mites or two-spotted spider mite": "tomato___spider_mites",
+    "tomato with target spot": "tomato___target_spot",
+    "tomato yellow leaf curl virus": "tomato___tomato_yellow_leaf_curl_virus",
+    "tomato mosaic virus": "tomato___tomato_mosaic_virus",
+    "healthy tomato plant": "tomato___healthy",
+
+    # PlantVillage / DINOv2 underscore labels (lowercased)
+    "apple___apple_scab": "apple___apple_scab",
+    "apple___black_rot": "apple___black_rot",
+    "apple___cedar_apple_rust": "apple___cedar_apple_rust",
+    "apple___healthy": "apple___healthy",
+    "blueberry___healthy": "blueberry___healthy",
+    "cherry_(including_sour)___powdery_mildew": "cherry___powdery_mildew",
+    "cherry_(including_sour)___healthy": "cherry___healthy",
+    "corn_(maize)___cercospora_leaf_spot gray_leaf_spot": "corn___cercospora_leaf_spot",
+    "corn_(maize)___common_rust_": "corn___common_rust",
+    "corn_(maize)___northern_leaf_blight": "corn___northern_leaf_blight",
+    "corn_(maize)___healthy": "corn___healthy",
+    "grape___black_rot": "grape___black_rot",
+    "grape___esca_(black_measles)": "grape___esca",
+    "grape___leaf_blight_(isariopsis_leaf_spot)": "grape___leaf_blight",
+    "grape___healthy": "grape___healthy",
+    "orange___haunglongbing_(citrus_greening)": "orange___haunglongbing",
+    "peach___bacterial_spot": "peach___bacterial_spot",
+    "peach___healthy": "peach___healthy",
+    "pepper,_bell___bacterial_spot": "pepper_bell___bacterial_spot",
+    "pepper,_bell___healthy": "pepper_bell___healthy",
+    "potato___early_blight": "potato___early_blight",
+    "potato___late_blight": "potato___late_blight",
+    "potato___healthy": "potato___healthy",
+    "raspberry___healthy": "raspberry___healthy",
+    "soybean___healthy": "soybean___healthy",
+    "squash___powdery_mildew": "squash___powdery_mildew",
+    "strawberry___leaf_scorch": "strawberry___leaf_scorch",
+    "strawberry___healthy": "strawberry___healthy",
+    "tomato___bacterial_spot": "tomato___bacterial_spot",
+    "tomato___early_blight": "tomato___early_blight",
+    "tomato___late_blight": "tomato___late_blight",
+    "tomato___leaf_mold": "tomato___leaf_mold",
+    "tomato___septoria_leaf_spot": "tomato___septoria_leaf_spot",
+    "tomato___spider_mites two-spotted_spider_mite": "tomato___spider_mites",
+    "tomato___target_spot": "tomato___target_spot",
+    "tomato___tomato_yellow_leaf_curl_virus": "tomato___tomato_yellow_leaf_curl_virus",
+    "tomato___tomato_mosaic_virus": "tomato___tomato_mosaic_virus",
+    "tomato___healthy": "tomato___healthy",
+
+    # wambugu71/crop_leaf_diseases_vit labels
+    "corn___common_rust": "corn___common_rust",
+    "corn___gray_leaf_spot": "corn___cercospora_leaf_spot",
+    "corn___leaf_blight": "corn___northern_leaf_blight",
+    "potato___early_blight": "potato___early_blight",
+    "potato___late_blight": "potato___late_blight",
+    "rice___brown_spot": "rice___brown_spot",
+    "rice___healthy": "rice___healthy",
+    "rice___hispa": "rice___hispa",
+    "rice___leaf_blast": "rice___blast",
+    "wheat___brown_rust": "wheat___brown_rust",
+    "wheat___healthy": "wheat___healthy",
+    "wheat___yellow_rust": "wheat___yellow_rust",
+}
+
+
+def resolve_disease_info(raw_label: str) -> Dict[str, Any]:
+    """Map raw model label string to canonical disease catalog metadata."""
+    normalized = raw_label.strip().lower()
+    canonical = LABEL_ALIASES.get(normalized)
+    if canonical and canonical in DISEASE_CATALOG:
+        return DISEASE_CATALOG[canonical]
+
+    # Fuzzy fallback on underscores/spaces
+    cleaned = normalized.replace(" ", "_")
+    for alias, key in LABEL_ALIASES.items():
+        if alias.replace(" ", "_") == cleaned and key in DISEASE_CATALOG:
+            return DISEASE_CATALOG[key]
+
+    # Generic structured fallback if an unseen label appears
+    is_healthy = "healthy" in normalized
+    parts = [p.strip(" _()") for p in raw_label.replace("___", "|").split("|") if p.strip()]
+    plant = parts[0].replace("_", " ").title() if parts else "Plant"
+    disease = "Healthy Leaf" if is_healthy else (parts[1].replace("_", " ").title() if len(parts) > 1 else raw_label)
+    return _entry(
+        plant, "", disease, is_healthy,
+        "Healthy green leaf appearance." if is_healthy else f"Visible symptoms consistent with {disease}.",
+        "No disease detected." if is_healthy else "Potential fungal, bacterial, or viral plant infection.",
+        "No treatment needed." if is_healthy else "Remove severely affected foliage and consult local plant health guidance.",
+        "Maintain proper sunlight, watering, and airflow.",
+    )

@@ -1,0 +1,61 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Per-user document, notes, favorites, detection history, quiz results, and notifications
+    match /users/{userId} {
+      allow read, create, update, delete:
+        if request.auth != null
+        && request.auth.uid == userId;
+
+      match /notes/{noteId} {
+        allow read, create, update, delete:
+          if request.auth != null
+          && request.auth.uid == userId;
+      }
+
+      match /favorites/{favoriteId} {
+        allow read, create, update, delete:
+          if request.auth != null
+          && request.auth.uid == userId;
+      }
+
+      match /detection_history/{historyId} {
+        allow read, create, update, delete:
+          if request.auth != null
+          && request.auth.uid == userId;
+      }
+
+      match /quiz_results/{resultId} {
+        allow read, create, update, delete:
+          if request.auth != null
+          && request.auth.uid == userId;
+      }
+
+      match /notifications/{notificationId} {
+        allow read, create, update, delete:
+          if request.auth != null
+          && request.auth.uid == userId;
+      }
+    }
+
+    // Username lookup used during login/signup
+    match /usernames/{username} {
+      allow read: if true;
+      allow create: if request.auth != null;
+      allow update, delete: if false;
+    }
+
+    // Shared plants and animals information collections (readable by all users)
+    match /plants/{plantId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    match /animals/{animalId} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
